@@ -217,8 +217,11 @@ footer{border-top:1px solid var(--gunmetal);padding-block:3rem calc(3rem + env(s
 footer .watch{display:grid;gap:.6rem}
 .legal{flex-basis:100%;margin:0;padding-top:1.5rem;border-top:1px solid var(--gunmetal);font-family:var(--f-tech);font-size:.7rem;letter-spacing:.12em;color:var(--alabaster-mute)}
 footer .watch .cere{font-size:.95rem;letter-spacing:.3em;color:var(--alabaster-dim)}
-.air{display:flex;align-items:center;gap:1rem;color:var(--alabaster-mute)}
-.air img{height:26px;width:auto;opacity:.9}
+.air{display:flex;align-items:center;gap:1rem;color:var(--alabaster-mute);text-decoration:none}
+.air img{height:26px;width:auto;opacity:.9;transition:opacity .3s}
+.air .tech{transition:color .3s}
+.air:hover img{opacity:1}
+.air:hover .tech{color:var(--aurum-light)}
 
 @keyframes ignite{0%{clip-path:circle(0% at 50% 50%);filter:brightness(2.2)}60%{filter:brightness(1.15)}100%{clip-path:circle(75% at 50% 50%);filter:brightness(1)}}
 @keyframes settle{0%{letter-spacing:.42em;opacity:0;filter:blur(6px)}100%{letter-spacing:.2em;opacity:1;filter:blur(0)}}
@@ -356,10 +359,10 @@ footer .watch .cere{font-size:.95rem;letter-spacing:.3em;color:var(--alabaster-d
     <div class="watch">
       <span class="cere">The watch holds</span>
     </div>
-    <div class="air">
+    <a class="air" href="https://useair.net/" target="_blank" rel="noopener">
       <span class="tech">Powered by</span>
       <img src="/assets/air.png" width="56" height="26" alt="Air" loading="lazy" decoding="async">
-    </div>
+    </a>
     <p class="legal">© <span id="yr">2026</span> TechCatalyst. All rights reserved.</p>
   </footer>
 </div>
