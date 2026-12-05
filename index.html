@@ -39,7 +39,7 @@
       "logo": "https://www.get-vigil.com/assets/vigil-mark.webp",
       "slogan": "So that others may live",
       "description": "VIGIL is a warning layer for the cameras a building already owns. When a weapon appears, the people inside know in seconds.",
-      "parentOrganization": { "@type": "Organization", "name": "TechCatalyst" }
+      "parentOrganization": { "@type": "Organization", "name": "TechCatalyst", "url": "https://techcatalyst.co/" }
     },
     {
       "@type": "Service",
@@ -216,6 +216,8 @@ input:focus,textarea:focus{outline:none;border-color:var(--aurum);background:rgb
 footer{border-top:1px solid var(--gunmetal);padding-block:3rem calc(3rem + env(safe-area-inset-bottom,0px));display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
 footer .watch{display:grid;gap:.6rem}
 .legal{flex-basis:100%;margin:0;padding-top:1.5rem;border-top:1px solid var(--gunmetal);font-family:var(--f-tech);font-size:.7rem;letter-spacing:.12em;color:var(--alabaster-mute)}
+.legal a{color:inherit;text-decoration:none;border-bottom:1px solid var(--gunmetal-hi);transition:color .3s,border-color .3s}
+.legal a:hover{color:var(--aurum-light);border-color:var(--aurum)}
 footer .watch .cere{font-size:.95rem;letter-spacing:.3em;color:var(--alabaster-dim)}
 .air{display:flex;align-items:center;gap:1rem;color:var(--alabaster-mute);text-decoration:none}
 .air img{height:26px;width:auto;opacity:.9;transition:opacity .3s}
@@ -363,7 +365,7 @@ footer .watch .cere{font-size:.95rem;letter-spacing:.3em;color:var(--alabaster-d
       <span class="tech">Powered by</span>
       <img src="/assets/air.png" width="56" height="26" alt="Air" loading="lazy" decoding="async">
     </a>
-    <p class="legal">© <span id="yr">2026</span> TechCatalyst. All rights reserved.</p>
+    <p class="legal">© <span id="yr">2026</span> <a href="https://techcatalyst.co/" target="_blank" rel="noopener">TechCatalyst</a>. All rights reserved.</p>
   </footer>
 </div>
 
