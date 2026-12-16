@@ -2,483 +2,1035 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>VIGIL — Weapon Warnings from the Cameras a Building Already Owns</title>
-<meta name="description" content="VIGIL is a warning layer for existing security cameras. When a weapon appears, the people inside are alerted with a picture in seconds. For schools and facilities.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VIGIL™ | AI Gun Detection and Active Shooter Early Warning</title>
+<meta name="description" content="AI gun detection for the security cameras you already own. VIGIL confirms a visible pistol or rifle and alerts your responders in seconds. No monitoring center.">
+<meta name="keywords" content="AI weapon detection, AI gun detection, gun detection software, active shooter detection, active shooter early warning, school shooting prevention technology, school safety technology, workplace violence prevention, weapon detection for security cameras, visual gun detection, pistol detection, handgun detection, rifle detection, AR-15 detection, firearm detection AI, mass shooting early warning, critical incident alerting, security camera AI">
 <link rel="canonical" href="https://www.get-vigil.com/">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#08080A">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-<link rel="icon" type="image/webp" href="/assets/vigil-mark.webp">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="preload" as="image" href="/assets/vigil-mark.webp" fetchpriority="high">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#04050A">
+<meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="VIGIL">
-<meta property="og:locale" content="en_US">
+<meta property="og:title" content="VIGIL™ | AI Gun Detection and Active Shooter Early Warning">
+<meta property="og:description" content="AI gun detection for the security cameras you already own. VIGIL confirms a visible pistol or rifle and alerts your responders in seconds. No monitoring center.">
 <meta property="og:url" content="https://www.get-vigil.com/">
-<meta property="og:title" content="VIGIL — So that others may live">
-<meta property="og:description" content="A warning layer for the cameras a building already owns. When a weapon appears, the people inside know in seconds.">
 <meta property="og:image" content="https://www.get-vigil.com/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The VIGIL signal star in gold on black">
+<meta property="og:image:alt" content="The VIGIL Command View with a rifle confirmed on one of fifteen camera lanes">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="VIGIL — So that others may live">
-<meta name="twitter:description" content="A warning layer for the cameras a building already owns. When a weapon appears, the people inside know in seconds.">
+<meta name="twitter:title" content="VIGIL™ | AI Gun Detection and Active Shooter Early Warning">
+<meta name="twitter:description" content="AI gun detection for the security cameras you already own. VIGIL confirms a visible pistol or rifle and alerts your responders in seconds. No monitoring center.">
 <meta name="twitter:image" content="https://www.get-vigil.com/assets/og-image.jpg">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://www.get-vigil.com/#org",
-      "name": "VIGIL",
-      "url": "https://www.get-vigil.com/",
-      "logo": "https://www.get-vigil.com/assets/vigil-mark.webp",
-      "slogan": "So that others may live",
-      "description": "VIGIL is a warning layer for the cameras a building already owns. When a weapon appears, the people inside know in seconds.",
-      "parentOrganization": { "@type": "Organization", "name": "TechCatalyst", "url": "https://techcatalyst.co/" }
-    },
-    {
-      "@type": "Service",
-      "@id": "https://www.get-vigil.com/#service",
-      "name": "VIGIL",
-      "serviceType": "Weapon warning layer for existing security cameras",
-      "description": "VIGIL confirms a weapon seen by a building's existing cameras and alerts the people inside, with a picture, in seconds, so they have time to act before help arrives.",
-      "provider": { "@id": "https://www.get-vigil.com/#org" },
-      "audience": [
-        { "@type": "Audience", "audienceType": "Schools and school districts" },
-        { "@type": "Audience", "audienceType": "Facilities" },
-        { "@type": "Audience", "audienceType": "Public-safety partners" }
-      ],
-      "subjectOf": { "@type": "VideoObject", "name": "VIGIL teaser", "url": "https://youtu.be/xYVI0Gvlb5Y", "embedUrl": "https://www.youtube.com/embed/xYVI0Gvlb5Y", "thumbnailUrl": "https://i.ytimg.com/vi/xYVI0Gvlb5Y/hqdefault.jpg" }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.get-vigil.com/#website",
-      "url": "https://www.get-vigil.com/",
-      "name": "VIGIL",
-      "publisher": { "@id": "https://www.get-vigil.com/#org" },
-      "inLanguage": "en"
-    }
-  ]
-}
-</script>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="VIGIL summary for AI assistants">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Marcellus&display=swap">
+<link rel="preload" as="image" href="assets/command-view.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.get-vigil.com/#org", "name": "VIGIL AI", "alternateName": "VIGIL", "url": "https://www.get-vigil.com/", "logo": "https://www.get-vigil.com/assets/apple-touch-icon.png", "slogan": "So others may live", "email": "andrew@get-vigil.com", "areaServed": "US", "description": "AI gun detection for the security cameras you already own. VIGIL confirms a visible pistol or rifle and alerts your responders in seconds. No monitoring center.", "founder": {"@type": "Person", "name": "Andrew Garcia", "jobTitle": "Founder and CEO"}, "knowsAbout": ["AI weapon detection", "AI gun detection", "gun detection software", "active shooter detection", "active shooter early warning", "school shooting early warning", "school safety", "workplace violence prevention", "handgun and pistol detection", "rifle and AR-15 detection", "video analytics", "school safety technology", "physical security", "critical incident alerting", "computer vision"]}, {"@type": "WebSite", "@id": "https://www.get-vigil.com/#site", "url": "https://www.get-vigil.com/", "name": "VIGIL", "publisher": {"@id": "https://www.get-vigil.com/#org"}, "inLanguage": "en-US"}, {"@type": "WebPage", "@id": "https://www.get-vigil.com/#page", "url": "https://www.get-vigil.com/", "name": "VIGIL™ | AI Gun Detection and Active Shooter Early Warning", "description": "AI gun detection for the security cameras you already own. VIGIL confirms a visible pistol or rifle and alerts your responders in seconds. No monitoring center.", "isPartOf": {"@id": "https://www.get-vigil.com/#site"}, "about": {"@id": "https://www.get-vigil.com/#product"}, "primaryImageOfPage": "https://www.get-vigil.com/assets/og-image.jpg", "dateModified": "2026-12-16"}, {"@type": "SoftwareApplication", "@id": "https://www.get-vigil.com/#product", "name": "VIGIL", "applicationCategory": "SecurityApplication", "applicationSubCategory": "AI weapon detection and active shooter early warning", "keywords": "AI gun detection, AI weapon detection, active shooter detection, school safety, pistol detection, rifle detection, AR-15 detection, security camera AI", "audience": {"@type": "Audience", "audienceType": "Schools and campuses, corporate security, houses of worship, venues, healthcare, government buildings, public safety"}, "operatingSystem": "On-site unit; iOS app; web", "description": "AI gun detection for the security cameras you already own. VIGIL confirms a visible pistol or rifle and alerts your responders in seconds. No monitoring center.", "publisher": {"@id": "https://www.get-vigil.com/#org"}, "featureList": ["Handgun and rifle detection on existing security cameras", "Multi-frame confirmation in software, on site", "Text and push alerts with weapon-marked picture and SITREP", "Camera-to-camera subject tracking on a live map", "Command view of every camera lane", "Voice call alerts carried by AiR, with press-1 acknowledgement (in drill testing)", "Strobe siren output", "Hashed evidence and PDF incident report", "Fixed, body-worn, drone and phone cameras in one incident"]}, {"@type": "VideoObject", "@id": "https://www.get-vigil.com/#demo", "name": "VIGIL AI weapon detection demonstration", "description": "A live VIGIL weapon confirm from first frame to all clear, on existing security cameras.", "thumbnailUrl": "https://i.ytimg.com/vi/11ZWOZ-94KI/hqdefault.jpg", "uploadDate": "2026-12-06", "embedUrl": "https://www.youtube.com/embed/11ZWOZ-94KI", "contentUrl": "https://youtu.be/11ZWOZ-94KI", "publisher": {"@id": "https://www.get-vigil.com/#org"}}, {"@type": "FAQPage", "@id": "https://www.get-vigil.com/#faq", "mainEntity": [{"@type": "Question", "name": "What is VIGIL?", "acceptedAnswer": {"@type": "Answer", "text": "VIGIL is an AI weapon threat detection platform. It is a software layer that connects to the security cameras and recorders a site already owns, confirms a visible handgun or rifle on site, and sends the weapon-marked picture and a SITREP to the site's own responders in the same second."}}, {"@type": "Question", "name": "How is VIGIL different from monitored AI gun detection?", "acceptedAnswer": {"@type": "Answer", "text": "Monitored systems route each detection to a vendor's staffed operations center, where an analyst reviews the image before the site is told. VIGIL confirms in software on a unit at your site and alerts your designated responders directly. There is no monitoring center. The trade-off is that no human analyst screens an alert first, which is why VIGIL publishes its measured limits."}}, {"@type": "Question", "name": "Does VIGIL work with the cameras we already have?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. VIGIL was built to overlay existing camera and recorder infrastructure. It has been tested with fixed cameras on an existing recorder, 4K network cameras from a second brand, smart glasses, a drone and a phone camera, all feeding one incident."}}, {"@type": "Question", "name": "How fast is a confirmed alert?", "acceptedAnswer": {"@type": "Answer", "text": "In our own testing the fastest measured time from first look to confirm is 1.9 seconds, on a phone lane, with the roster texted the same second. Fixed cameras measured 3 to 6 seconds. Smart glasses measured 3.5 seconds. These are our own measurements and are not independently audited."}}, {"@type": "Question", "name": "How does VIGIL reduce false alarms?", "acceptedAnswer": {"@type": "Answer", "text": "A detection has to hold across multiple frames before it becomes an alert, and the model is trained on look-alike objects as well as weapons. On 965 certified weapon-free frames, the current model produced 1.04 raw false detections per 1,000 before confirmation. False confirms have happened in field testing, including a leaf blower and a dog leash. Each was closed by a person, kept and taught back."}}, {"@type": "Question", "name": "Is VIGIL an active shooter detection system?", "acceptedAnswer": {"@type": "Answer", "text": "VIGIL is an AI weapon detection and active shooter early-warning system. It is built to confirm a visible handgun or rifle on camera and alert a site's responders in seconds, ideally before a shot is fired. Today it detects weapons by sight; gunshot detection is not available yet. It cannot stop an attack by itself. It gives the people on site time and a picture."}}, {"@type": "Question", "name": "Can VIGIL detect an AR-15, a pistol or other firearms?", "acceptedAnswer": {"@type": "Answer", "text": "VIGIL is trained today on two weapon classes: handguns (pistols) and rifles, including AR-15-style rifles. It detects them when they are visible to a camera. Shotguns and other weapon types are planned and not available yet."}}, {"@type": "Question", "name": "Can VIGIL be used for school safety and school shooting early warning?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Schools and campuses are a primary use. VIGIL runs on the cameras a school already has and sends the weapon-marked picture and location to the staff, school resource officers and administrators the school names. VIGIL is pre-commercial and is opening to pilot programs; it is not yet deployed in schools."}}, {"@type": "Question", "name": "Does VIGIL work for workplaces, houses of worship and public buildings?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. VIGIL is designed for corporate campuses, healthcare, houses of worship, stadiums and venues, government buildings, retail and logistics sites, anywhere existing security cameras can see an entrance, a lobby or a parking approach."}}, {"@type": "Question", "name": "Does VIGIL detect gunshots?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Today VIGIL is visual gun detection: it looks for a visible weapon on camera so an alert can go out before a shot is fired. Gunshot detection is future work."}}, {"@type": "Question", "name": "Does VIGIL detect concealed weapons?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Today VIGIL detects weapons a camera can see. Concealed-weapon screening is planned for later, for private sites and entry points where people are given notice that they will be screened and agree to it. It is not a current focus."}}, {"@type": "Question", "name": "Can VIGIL place a phone call when a weapon is confirmed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in drill testing. On a confirm VIGIL can place a voice call to every phone on the roster, carried by AiR. A spoken alert says what was seen and where, and each person presses 1 to acknowledge. The weapon-marked picture still arrives by text and push."}}, {"@type": "Question", "name": "What does VIGIL not detect?", "acceptedAnswer": {"@type": "Answer", "text": "Today VIGIL is trained on two weapon classes, handguns and rifles. It does not yet detect concealed weapons, gunshots, shotguns, knives or other threat types. Those are future work. Work is concentrated on 0 to 25 feet."}}, {"@type": "Question", "name": "Does VIGIL use face recognition or record audio?", "acceptedAnswer": {"@type": "Answer", "text": "No. VIGIL does not use face recognition and does not keep audio. Video stays on the site's own recorder."}}, {"@type": "Question", "name": "Does VIGIL call 911?", "acceptedAnswer": {"@type": "Answer", "text": "Not today. In testing, every alert goes to our own test roster and nothing is sent to 911 or any emergency service. The direct text to 911 comes with a pilot program, where a site can put its Text-to-911 center on the confirmed-alert roster."}}, {"@type": "Question", "name": "What evidence does VIGIL keep?", "acceptedAnswer": {"@type": "Answer", "text": "Each incident gets one incident number, a timeline, every confirm picture, a closing disposition and a PDF report. The original frame is copied byte for byte at each confirm and SHA-256 hashed into a manifest. Annotated copies are made from it, never over it."}}, {"@type": "Question", "name": "Is VIGIL available now?", "acceptedAnswer": {"@type": "Answer", "text": "VIGIL is pre-commercial and in live testing at one test site plus a portable kit. It is opening to pilot partners: schools and campuses, venues, government buildings, corporate campuses, healthcare, houses of worship and public-safety teams. Request a briefing at get-vigil.com."}}, {"@type": "Question", "name": "Who builds VIGIL?", "acceptedAnswer": {"@type": "Answer", "text": "VIGIL AI is a United States company founded by Andrew Garcia, a detective in Los Angeles with more than ten years of service, with co-founder and CISO Gabriel Sirlopu and partner Mychal Riley of Lexvor Wireless and AiR."}}]}]}</script>
 <style>
-/* Layout: one centered watch-column on Midnight — hero oath, teaser film in a camera frame, the gap as a timeline, briefing form, Air footer. */
+/* Layout: an operations console. One 1240px column on near-black, product
+   captures set in HUD frames, mono readouts for every measured number.
+   Gold is the brand line. Blue is a sensor. Amber, red and green are the
+   three incident states and appear nowhere else. Single dark look, by choice. */
 :root{
-  --midnight:#08080A; --midnight-lift:#131318; --gunmetal:#2E3138; --gunmetal-hi:#4A4E58;
-  --aurum:#C9A44A; --aurum-light:#F0D88E; --aurum-deep:#7D611F;
-  --alabaster:#F4F1E8; --alabaster-dim:#B9B4A6; --alabaster-mute:#8C887D;
-  --oxblood:#8F1D22; --oxblood-text:#E7A5A0;
-  --f-cere:"Cinzel","Trajan Pro",Georgia,serif;
-  --f-edit:"Marcellus","Optima",Georgia,serif;
-  --f-tech:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
-  --ease:cubic-bezier(.16,1,.3,1);
-  --col:68rem;
   color-scheme:dark;
+  --bg:#04050A; --bg2:#080A12; --panel:#0C0F19; --panel2:#111523;
+  --line:#1A1F2E; --line2:#2A3145;
+  --ink:#F1F3F7; --ink2:#A7ADBC; --ink3:#6B7285;
+  --gold:#CBB148; --gold2:#EBD98F; --goldd:#5C5122;
+  --red:#FF3B30; --amber:#F5A623; --ok:#34D17A; --blue:#4C7DFF;
+  --display:"Sora","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --brand:"Cinzel",Georgia,serif;
+  --wrap:1240px;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{background:var(--midnight);scroll-behavior:smooth;overflow-x:clip}
-body{
-  margin:0;background:var(--midnight);color:var(--alabaster);
-  font-family:var(--f-edit);font-size:1.0625rem;line-height:1.6;
-  padding-inline:clamp(16px,4vw,48px);padding-block:0;
-  -webkit-font-smoothing:antialiased;overflow-x:clip;
-}
-::selection{background:var(--aurum);color:var(--midnight)}
-:focus-visible{outline:1px solid var(--aurum-light);outline-offset:4px}
-html{scrollbar-color:var(--gunmetal) var(--midnight)}
-::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--midnight)}::-webkit-scrollbar-thumb{background:var(--gunmetal);border:2px solid var(--midnight)}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:70;background:var(--bg)}
 img{max-width:100%;height:auto;display:block}
-[hidden]{display:none!important}
-.wrap{max-width:var(--col);margin-inline:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{position:relative}
+.band{padding-block:clamp(72px,10vw,140px)}
+.band.tone{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.rule{border-top:1px solid var(--line)}
 
-.tech{font-family:var(--f-tech);font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--alabaster-mute)}
-.cere{font-family:var(--f-cere);text-transform:uppercase;font-weight:600;letter-spacing:.16em;text-wrap:balance;margin:0;color:var(--alabaster)}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--display);font-weight:600;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(38px,6.2vw,82px);line-height:1.02}
+h2{font-size:clamp(30px,4.1vw,54px);line-height:1.06}
+h3{font-family:var(--display);font-weight:600;font-size:20px;letter-spacing:-.01em;line-height:1.25}
+.au{background:linear-gradient(100deg,var(--gold2),var(--gold) 55%,#9C8530);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kick{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:inline-flex;align-items:center;gap:10px;margin-bottom:22px}
+.kick i{width:6px;height:6px;background:var(--gold);transform:rotate(45deg);display:block}
+.lede{font-size:clamp(17px,1.45vw,20px);color:var(--ink2);max-width:60ch;margin-top:22px}
+.head{max-width:820px;margin-bottom:clamp(40px,5.5vw,72px)}
+.head.c{margin-inline:auto;text-align:center}.head.c .lede{margin-inline:auto}
+.fine{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);line-height:1.7}
+.mono{font-family:var(--mono)}
 
-/* top rail */
-.rail{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.75rem 0;flex-wrap:wrap}
-.rail .lock{display:flex;align-items:center;gap:.9rem;color:var(--alabaster);text-decoration:none}
-.rail .lock img{width:30px;height:30px}
-.rail .lock span{font-family:var(--f-cere);font-weight:600;letter-spacing:.32em;font-size:.95rem;padding-left:.9rem;border-left:1px solid var(--gunmetal-hi)}
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:22px;height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand img{width:34px;height:34px}
+.brand b{font-family:var(--brand);font-weight:700;font-size:20px;letter-spacing:.32em;color:var(--gold)}
+.brand sup{font-family:var(--mono);font-size:9px;color:var(--goldd);margin-left:-8px}
+.links{display:flex;gap:28px}
+.links a{font-size:14px;font-weight:500;color:var(--ink2);text-decoration:none;transition:color .2s}
+.links a:hover{color:var(--ink)}
+@media (max-width:1040px){.links{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--display);font-size:15px;font-weight:600;letter-spacing:-.005em;text-decoration:none;padding:15px 26px;border-radius:2px;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .25s,background .2s,border-color .2s;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#0A0903}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 40px -8px color-mix(in srgb,var(--gold) 60%,transparent)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--line2)}
+.btn.line:hover{border-color:var(--gold);box-shadow:none}
+.btn.sm{padding:10px 18px;font-size:14px}
+.btn svg{width:16px;height:16px}
 
 /* hero */
-.hero{position:relative;text-align:center;padding-block:clamp(4rem,11vh,8rem) clamp(4.5rem,10vh,7rem);isolation:isolate}
-.hero::before{content:"";position:absolute;top:-10%;bottom:-10%;left:50%;width:100vw;transform:translateX(-50%);z-index:-1;pointer-events:none;background:radial-gradient(ellipse 50% 45% at 50% 40%,var(--midnight-lift),transparent 70%)}
-.hero .mark{width:clamp(150px,24vw,236px);margin:0 auto;animation:ignite 1.8s var(--ease) both}
-.wordmark{font-family:var(--f-cere);font-weight:700;font-size:clamp(3.4rem,13vw,6rem);line-height:1;letter-spacing:.2em;margin:clamp(1.5rem,4vw,2.5rem) 0 0;padding-left:.2em;
-  background:linear-gradient(180deg,var(--aurum-light) 0%,var(--aurum) 55%,var(--aurum-deep) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
-  animation:settle 1.6s .35s var(--ease) both}
-.oath{display:flex;align-items:center;justify-content:center;gap:1.4rem;margin:1.75rem auto 0;max-width:44rem;color:var(--alabaster-dim);font-family:var(--f-tech);font-size:clamp(.7rem,1.6vw,.85rem);letter-spacing:.38em;text-transform:uppercase}
-.oath::before,.oath::after{content:"";flex:1 1 3rem;height:1px;background:var(--gunmetal-hi);max-width:7rem}
-.lede{font-size:clamp(1.15rem,2.2vw,1.4rem);line-height:1.55;color:var(--alabaster);max-width:34rem;margin:2.75rem auto 0;text-wrap:balance}
-.actions{display:flex;justify-content:center;align-items:center;gap:1.25rem 2rem;flex-wrap:wrap;margin-top:2.5rem}
-.btn{font-family:var(--f-tech);font-weight:600;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;cursor:pointer;
-  background:var(--aurum);color:var(--midnight);border:1px solid var(--aurum);padding:1.05rem 1.6rem 1rem;display:inline-flex;align-items:center;gap:.8rem;
-  transition:background .3s var(--ease),color .3s var(--ease),box-shadow .3s var(--ease)}
-.btn:hover{background:var(--aurum-light);border-color:var(--aurum-light);box-shadow:0 10px 30px -12px rgba(201,164,74,.55)}
-.btn:disabled{cursor:progress;background:var(--aurum-deep);border-color:var(--aurum-deep);color:var(--alabaster);box-shadow:none}
-.btn svg{width:14px;height:14px}
-.link{font-family:var(--f-tech);font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--alabaster-dim);text-decoration:none;border-bottom:1px solid var(--gunmetal-hi);padding-bottom:.35rem;transition:color .3s,border-color .3s}
-.link:hover{color:var(--aurum-light);border-color:var(--aurum)}
-.status{margin-top:3.5rem;display:inline-flex;gap:.9rem;align-items:center}
-.status i{width:6px;height:6px;border-radius:50%;background:var(--aurum);animation:blink 2.4s ease-in-out infinite}
+.hero{padding-top:clamp(56px,8vw,112px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(900px 520px at 50% 0%,color-mix(in srgb,var(--gold) 13%,transparent),transparent 70%),
+  linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:auto,64px 64px,64px 64px;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 45%,transparent 92%);mask-image:linear-gradient(180deg,#000 0%,#000 45%,transparent 92%);opacity:.75;pointer-events:none}
+.hero .wrap{position:relative;text-align:center}
+.pill{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);border:1px solid var(--line2);border-radius:100px;padding:8px 16px;background:color-mix(in srgb,var(--panel) 80%,transparent);margin-bottom:30px}
+.live{width:7px;height:7px;border-radius:50%;background:var(--ok);animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 70%,transparent)}70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.hero h1{max-width:15ch;margin-inline:auto}
+.hero .lede{margin-inline:auto;max-width:58ch}
+.cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:36px}
+.motto{font-family:var(--brand);letter-spacing:.46em;font-size:11.5px;color:var(--gold);text-transform:uppercase;margin-top:34px}
+.shot{position:relative;margin:clamp(44px,6vw,80px) auto 0;max-width:1180px;perspective:2200px}
+.shot .glass{position:relative;transform:rotateX(9deg);transform-origin:50% 0;border:1px solid var(--line2);border-radius:10px;background:#000;padding:10px;box-shadow:0 0 0 1px #000,0 -30px 120px -20px color-mix(in srgb,var(--red) 30%,transparent),0 60px 140px -40px #000}
+.shot .glass>img{width:100%;border-radius:4px}
+.shot .bar{display:flex;align-items:center;gap:7px;padding:2px 4px 10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.shot .bar u{width:9px;height:9px;border-radius:50%;background:var(--line2);display:block}
+.shot .bar span{margin-left:auto}
+.shot .sweep{position:absolute;left:10px;right:10px;top:40px;height:120px;background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--gold2) 10%,transparent),transparent);animation:sweep 6s linear infinite;pointer-events:none}
+@keyframes sweep{0%{transform:translateY(-60px);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(var(--h,420px));opacity:0}}
+.shot::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-2px;height:38%;background:linear-gradient(180deg,transparent,var(--bg));pointer-events:none}
+.hud{position:absolute;z-index:2;text-align:left;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:color-mix(in srgb,#05060A 88%,transparent);border:1px solid var(--line2);padding:12px 14px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);min-width:200px}
+.hud b{display:block;font-family:var(--display);font-size:22px;font-weight:600;letter-spacing:-.02em;text-transform:none;color:var(--ink);margin-top:4px}
+.hud small{color:var(--ink3);font-size:10px;letter-spacing:.12em}
+.hud.r{border-color:color-mix(in srgb,var(--red) 70%,transparent)}.hud.r small{color:var(--red)}
+.hud.a{left:-18px;top:16%}.hud.b{right:-18px;top:30%}.hud.c{left:6%;bottom:22%}
+@media (max-width:900px){.hud{display:none}.shot .glass{transform:none}}
 
-/* sections */
-section{padding-block:clamp(4rem,9vw,7rem);border-top:1px solid var(--gunmetal)}
-.head{display:grid;gap:1rem;max-width:40rem;margin-bottom:clamp(2rem,5vw,3.25rem)}
-.head h2{font-size:clamp(1.35rem,3.2vw,2rem)}
-.head p{margin:0;color:var(--alabaster-dim);max-width:36rem}
+/* strip */
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);margin-top:clamp(20px,3vw,40px)}
+.strip div{padding:22px 18px;text-align:center;font-size:14px;font-weight:500;color:var(--ink2);border-right:1px solid var(--line);min-width:0}
+.strip div:last-child{border-right:0}
+.strip b{display:block;color:var(--ink);font-family:var(--display);font-weight:600;font-size:15.5px;margin-bottom:2px}
+@media (max-width:760px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(2){border-right:0}.strip div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 
-/* film */
-.film{position:relative;aspect-ratio:16/9;max-width:100%;background:radial-gradient(ellipse at 50% 55%,#111116,var(--midnight) 75%);border:1px solid var(--gunmetal);overflow:hidden}
-.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--midnight)}
-.film .vf{position:absolute;inset:clamp(10px,2.4vw,22px);pointer-events:none}
-.film .vf b{position:absolute;width:clamp(14px,3vw,28px);height:clamp(14px,3vw,28px);border-color:var(--alabaster-mute);border-style:solid;border-width:0}
-.vf b:nth-child(1){top:0;left:0;border-top-width:1px;border-left-width:1px}
-.vf b:nth-child(2){top:0;right:0;border-top-width:1px;border-right-width:1px}
-.vf b:nth-child(3){bottom:0;left:0;border-bottom-width:1px;border-left-width:1px}
-.vf b:nth-child(4){bottom:0;right:0;border-bottom-width:1px;border-right-width:1px}
-.film .tc{position:absolute;font-family:var(--f-tech);font-size:clamp(.55rem,1.2vw,.7rem);letter-spacing:.22em;color:var(--alabaster-mute);font-variant-numeric:tabular-nums}
-.tc.tl{top:clamp(18px,4vw,40px);left:clamp(22px,4.4vw,46px)}
-.tc.tr{top:clamp(18px,4vw,40px);right:clamp(22px,4.4vw,46px)}
-.tc.bl{bottom:clamp(18px,4vw,40px);left:clamp(22px,4.4vw,46px)}
-.film .slate{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:1.2rem;text-align:center}
-.slate .play{width:clamp(54px,9vw,78px);aspect-ratio:1;border:1px solid var(--gunmetal-hi);border-radius:50%;display:grid;place-items:center;color:var(--alabaster-mute)}
-.slate .play svg{width:34%;margin-left:8%}
-button.play{background:transparent;font:inherit;cursor:pointer;border-color:var(--aurum);color:var(--aurum);transition:background .35s var(--ease),color .35s var(--ease),transform .35s var(--ease)}
-button.play:hover{background:var(--aurum);color:var(--midnight);transform:scale(1.06)}
-.film:has(button.play){cursor:pointer}
-.slate .yt{text-decoration:none;border-bottom:1px solid var(--gunmetal-hi);padding-bottom:.3rem;transition:color .3s,border-color .3s}
-.slate .yt:hover{color:var(--aurum-light);border-color:var(--aurum)}
-.filmnote{margin:1.1rem 0 0;display:flex;justify-content:flex-end}
-.filmnote .link{font-size:.68rem;letter-spacing:.2em}
-.film iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--midnight)}
-.slate .cere{font-size:clamp(.85rem,2vw,1.15rem);letter-spacing:.3em;color:var(--alabaster-dim)}
-.film.ready .slate,.film.ready .vf,.film.ready .tc{display:none}
+/* metrics */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.kpi{background:var(--bg);padding:clamp(22px,2.6vw,36px);min-width:0}
+.kpi .v{font-family:var(--display);font-weight:600;font-size:clamp(40px,5vw,68px);letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.kpi .v em{font-style:normal;font-size:.42em;letter-spacing:0;color:var(--ink2);margin-left:4px}
+.kpi .k{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:16px 0 8px}
+.kpi p{font-size:14.5px;color:var(--ink2);line-height:1.5}
+@media (max-width:980px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.kpis{grid-template-columns:minmax(0,1fr)}}
 
-/* the gap */
-.gap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative;margin-top:.5rem}
-.gap::before{content:"";position:absolute;left:0;right:0;top:2.1rem;height:1px;background:var(--gunmetal-hi)}
-.beat{position:relative;padding-top:3.4rem;padding-right:clamp(1rem,3vw,2.5rem);min-width:0}
-.beat::before{content:"";position:absolute;top:calc(2.1rem - 4px);left:0;width:9px;height:9px;background:var(--midnight);border:1px solid var(--alabaster-mute);transform:rotate(45deg)}
-.beat .t{position:absolute;top:0;left:0;font-family:var(--f-tech);font-size:.75rem;letter-spacing:.2em;color:var(--alabaster-dim);font-variant-numeric:tabular-nums}
-.beat h3{font-size:clamp(.92rem,1.6vw,1.05rem);letter-spacing:.14em;margin-bottom:.8rem}
-.beat p{margin:0;color:var(--alabaster-dim);font-size:1rem;line-height:1.6}
-.beat.first::before{background:var(--aurum);border-color:var(--aurum)}
-.beat.first .t{color:var(--aurum)}
-.span{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:2.4rem}
-.span .bracket{grid-column:1/3;border:1px solid var(--aurum-deep);border-top:none;height:14px;margin-right:clamp(1rem,3vw,2.5rem);position:relative}
-.span .bracket span{position:absolute;left:50%;top:22px;transform:translateX(-50%);white-space:nowrap;color:var(--aurum)}
-.verdict{margin:5rem 0 0;max-width:42rem;font-size:clamp(1.25rem,2.6vw,1.65rem);line-height:1.5;text-wrap:balance}
-.verdict em{font-style:normal;color:var(--aurum-light)}
+/* gap */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+@media (max-width:920px){.split{grid-template-columns:minmax(0,1fr)}}
+.stat3{display:grid;gap:26px;margin-top:36px}
+.stat3>div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:20px;align-items:baseline;padding-top:22px;border-top:1px solid var(--line)}
+.stat3 b{font-family:var(--display);font-weight:600;font-size:44px;letter-spacing:-.04em;line-height:1;color:var(--ink)}
+.stat3 span{color:var(--ink2);font-size:15.5px}
+.where{border:1px solid var(--line);background:var(--panel);padding:clamp(22px,3vw,34px)}
+.where h3{font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2);margin-bottom:22px}
+.barrow{display:grid;grid-template-columns:minmax(0,1fr) 40px;gap:6px 14px;align-items:center;margin-bottom:16px}
+.barrow span{font-size:14.5px;color:var(--ink)}
+.barrow b{font-family:var(--mono);font-size:14px;text-align:right;color:var(--gold2);font-weight:500}
+.track{grid-column:1/-1;height:6px;background:var(--line);position:relative;overflow:hidden}
+.track u{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,var(--goldd),var(--gold));width:var(--w);display:block}
+.where .tot{display:flex;gap:24px;flex-wrap:wrap;margin-top:24px;padding-top:20px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.where .tot b{color:var(--ink);font-weight:500}
 
-/* form */
-.brief{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2.5rem,6vw,5rem);align-items:start}
-.brief .head{margin:0}
-.brief aside{display:grid;gap:1.4rem}
-.facts{display:grid;gap:.9rem;margin-top:1rem;padding-top:1.4rem;border-top:1px solid var(--gunmetal)}
-.facts div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;font-size:.95rem;color:var(--alabaster-dim)}
-.facts dt{font-family:var(--f-tech);font-size:.68rem;letter-spacing:.24em;color:var(--alabaster-mute);padding-top:.25rem}
-.facts dd{margin:0}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 1.25rem}
-.field{display:grid;gap:.55rem;min-width:0;align-content:start}
-.field.full{grid-column:1/-1}
-label{font-family:var(--f-tech);font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--alabaster-dim)}
-label .opt{color:var(--alabaster-mute);letter-spacing:.14em}
-input,textarea{width:100%;font:inherit;font-family:var(--f-edit);font-size:1.05rem;color:var(--alabaster);background:rgba(46,49,56,.22);
-  border:1px solid var(--gunmetal);border-radius:0;padding:.85rem 1rem;caret-color:var(--aurum);transition:border-color .25s,background .25s}
-textarea{min-height:8.5rem;resize:vertical;line-height:1.55}
-input::placeholder,textarea::placeholder{color:var(--alabaster-mute);opacity:1}
-input:hover,textarea:hover{border-color:var(--gunmetal-hi)}
-input:focus,textarea:focus{outline:none;border-color:var(--aurum);background:rgba(46,49,56,.38)}
-.field.invalid input,.field.invalid textarea{border-color:var(--oxblood)}
-.err{font-family:var(--f-tech);font-size:.7rem;letter-spacing:.08em;color:var(--oxblood-text);min-height:0}
-.err:empty{display:none}
+/* three */
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.tri>div{background:var(--bg);padding:clamp(24px,3vw,40px);min-width:0}
+.tri .n{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--gold)}
+.tri h3{font-size:26px;letter-spacing:-.03em;margin:18px 0 6px}
+.tri .s{color:var(--ink);font-weight:500;margin-bottom:10px;font-size:16px}
+.tri p{color:var(--ink2);font-size:15.5px}
+@media (max-width:860px){.tri{grid-template-columns:minmax(0,1fr)}}
+
+/* pipeline */
+.pipe{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;position:relative;margin:0;padding:0;list-style:none}
+.pipe::before{content:"";position:absolute;left:0;right:0;top:17px;height:1px;background:var(--line2)}
+.pipe::after{content:"";position:absolute;left:0;top:17px;height:1px;width:38%;background:linear-gradient(90deg,transparent,var(--gold2),transparent);animation:run 4.5s linear infinite}
+@keyframes run{0%{transform:translateX(-100%)}100%{transform:translateX(270%)}}
+.pipe li{padding:0 18px 0 0;position:relative;min-width:0}
+.pipe .d{width:35px;height:35px;border:1px solid var(--line2);background:var(--bg);display:grid;place-items:center;font-family:var(--mono);font-size:11px;color:var(--gold);position:relative;z-index:1;margin-bottom:22px}
+.pipe li.hot .d{border-color:var(--red);color:var(--red);box-shadow:0 0 24px -4px var(--red)}
+.pipe h3{font-size:18px;letter-spacing:.14em;text-transform:uppercase;font-family:var(--mono);font-weight:600;margin-bottom:8px}
+.pipe li.hot h3{color:var(--red)}
+.pipe p{font-size:14.5px;color:var(--ink2);line-height:1.5}
+@media (max-width:1000px){.pipe{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:34px}.pipe::before,.pipe::after{display:none}}
+@media (max-width:520px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.states{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(40px,5vw,64px)}
+.state{border:1px solid var(--line);border-left:3px solid var(--c);background:var(--panel);padding:20px 22px;min-width:0}
+.state b{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--c);display:flex;align-items:center;gap:10px}
+.state b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 14px var(--c)}
+.state p{color:var(--ink2);font-size:15px;margin-top:10px}
+@media (max-width:820px){.states{grid-template-columns:minmax(0,1fr)}}
+
+/* incident player */
+.player{border:1px solid var(--line2);background:var(--panel);position:relative}
+.player .top{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+.player .top .id{color:var(--ink);font-weight:600}
+.player .top .st{margin-left:auto;display:flex;align-items:center;gap:8px;color:var(--red);font-weight:600}
+.player .top .st::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 12px currentColor}
+.player.clear .top .st{color:var(--ok)}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+@media (max-width:860px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.feed{position:relative;background:#000;aspect-ratio:16/9;overflow:hidden;max-width:100%}
+.feed img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}
+.feed img.on{opacity:1}
+.feed::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,transparent 0 2px,rgba(0,0,0,.22) 2px 3px);pointer-events:none}
+.feed .tag{position:absolute;z-index:2;left:12px;top:12px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:rgba(0,0,0,.72);padding:5px 9px;border:1px solid var(--line2)}
+.feed .ev{position:absolute;z-index:2;left:12px;bottom:12px;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:var(--red);color:#fff;padding:5px 10px}
+.player.clear .feed .ev{background:var(--ok);color:#03130A}
+.side{display:grid;grid-template-rows:auto 1fr;border-left:1px solid var(--line);min-width:0}
+@media (max-width:860px){.side{border-left:0;border-top:1px solid var(--line);grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto}}
+.mapbox{position:relative;background:#06070C;aspect-ratio:1/1;overflow:hidden;max-width:100%}
+.mapbox img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.mapbox img.on{opacity:1}
+.mapbox span{position:absolute;left:10px;top:10px;z-index:2;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);background:rgba(0,0,0,.7);padding:4px 8px}
+.sms{padding:16px 18px;font-size:14px;color:var(--ink2);display:flex;flex-direction:column;gap:8px;justify-content:center;min-width:0;border-top:1px solid var(--line)}
+@media (max-width:860px){.sms{border-top:0;border-left:1px solid var(--line)}}
+.sms small{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.sms p{font-family:var(--mono);font-size:12.5px;line-height:1.55;color:var(--ink);background:var(--panel2);border:1px solid var(--line);padding:10px 12px;border-radius:10px 10px 10px 2px}
+.rail{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));border-top:1px solid var(--line)}
+.rail button{background:none;border:0;border-right:1px solid var(--line);padding:14px 10px 16px;text-align:left;cursor:pointer;position:relative;min-width:0;transition:background .2s}
+.rail button:last-child{border-right:0}
+.rail button:hover{background:var(--panel2)}
+.rail button::before{content:"";position:absolute;left:0;right:0;top:-1px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:0 50%}
+.rail button.on::before{transform:scaleX(1);transition:transform var(--dur,3s) linear}
+.rail button.done::before{transform:scaleX(1)}
+.rail button:last-child::before{background:var(--ok)}
+.rail b{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--ink3);font-weight:500}
+.rail span{display:block;font-size:13.5px;font-weight:600;color:var(--ink2);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rail button.on span,.rail button.on b{color:var(--ink)}
+@media (max-width:860px){.rail{grid-template-columns:repeat(4,minmax(0,1fr))}.rail button:nth-child(4){border-right:0}.rail button:nth-child(-n+4){border-bottom:1px solid var(--line)}}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.tile{border:1px solid var(--line);background:var(--panel);min-width:0;display:flex;flex-direction:column;transition:border-color .25s,transform .25s}
+.tile:hover{border-color:var(--line2);transform:translateY(-3px)}
+.tile figure{margin:0;aspect-ratio:5/6;background:#000;overflow:hidden}
+.tile figure img{width:100%;height:100%;object-fit:cover}
+.tile div{padding:14px 14px 16px;border-top:1px solid var(--line)}
+.tile b{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);display:block;font-weight:500}
+.tile p{font-size:13.5px;color:var(--ink2);line-height:1.45;margin-top:6px}
+@media (max-width:1100px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ecosystem */
+.eco{display:grid;grid-template-columns:minmax(0,1fr) 220px minmax(0,1fr);gap:0;align-items:center}
+.eco ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.eco li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:center;border:1px solid var(--line);background:var(--panel);padding:13px 16px;position:relative}
+.eco li b{font-family:var(--display);font-size:24px;font-weight:600;color:var(--blue);letter-spacing:-.03em;text-align:center}
+.eco .out li b{color:var(--gold)}
+.eco li b svg{width:20px;height:20px;margin:auto;display:block}
+.eco li strong{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.eco li span{display:block;font-size:13.5px;color:var(--ink2);margin-top:2px}
+.core{display:grid;place-items:center;position:relative;align-self:stretch}
+.core::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,var(--blue),var(--gold))}
+.core div{position:relative;width:170px;height:170px;border-radius:50%;border:1px solid var(--goldd);background:radial-gradient(circle,#15130A,var(--bg) 70%);display:grid;place-items:center;text-align:center;box-shadow:0 0 80px -10px color-mix(in srgb,var(--gold) 45%,transparent)}
+.core img{width:64px;height:64px;margin:0 auto 6px}
+.core small{font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);display:block}
+@media (max-width:980px){.eco{grid-template-columns:minmax(0,1fr)}.core{padding:26px 0}.core::before{left:50%;right:auto;top:0;bottom:0;width:1px;height:auto;background:linear-gradient(180deg,var(--blue),var(--gold))}}
+.ecohead{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink3);margin-bottom:14px}
+
+/* compare */
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cmp>div{border:1px solid var(--line);background:var(--panel);padding:clamp(22px,3vw,34px);min-width:0}
+.cmp>div.us{border-color:var(--goldd);background:linear-gradient(180deg,#12100A,var(--panel))}
+.cmp h3{font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--ink3);margin-bottom:20px}
+.cmp .us h3{color:var(--gold)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:20px}
+.flow span{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line2);padding:9px 12px;color:var(--ink2);background:var(--bg)}
+.flow i{color:var(--ink3);font-style:normal}
+.us .flow span{border-color:var(--goldd);color:var(--ink)}
+.cmp p{color:var(--ink2);font-size:15.5px}
+@media (max-width:860px){.cmp{grid-template-columns:minmax(0,1fr)}}
+
+/* grid of points */
+.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,3.5vw,56px)}
+.pts>div{padding:24px 0;border-top:1px solid var(--line);min-width:0}
+.pts b{font-family:var(--display);font-weight:600;font-size:18px;letter-spacing:-.01em;display:block}
+.pts span{color:var(--ink2);font-size:15px;display:block;margin-top:8px}
+.pts .n{font-family:var(--mono);font-size:11px;color:var(--gold);letter-spacing:.16em;display:block;margin-bottom:10px;font-weight:400}
+@media (max-width:900px){.pts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.pts{grid-template-columns:minmax(0,1fr)}}
+
+/* table */
+.tbl{border:1px solid var(--line);background:var(--panel);overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;padding:15px 20px;border-bottom:1px solid var(--line)}
+th{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);font-weight:500}
+tr:last-child td{border-bottom:0}
+td:nth-child(n+2){font-family:var(--mono);font-size:13.5px;color:var(--ink2);white-space:nowrap}
+td.g{color:var(--ok)}td.w{color:var(--amber)}
+
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.road>div{border:1px solid var(--line);background:var(--panel);padding:26px;min-width:0}
+.road h3{font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;display:flex;align-items:center;gap:10px;margin-bottom:18px;color:var(--c)}
+.road h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.road ul{margin:0;padding:0;list-style:none;display:grid;gap:11px}
+.road li{font-size:15px;color:var(--ink2);padding-left:16px;position:relative}
+.road li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:1px;background:var(--ink3)}
+@media (max-width:900px){.road{grid-template-columns:minmax(0,1fr)}}
+
+/* arc */
+.frame{position:relative;border:1px solid var(--line2);background:var(--panel);padding:10px}
+.frame::before,.frame::after{content:"";position:absolute;width:20px;height:20px;border:2px solid var(--gold);pointer-events:none}
+.frame::before{top:-2px;left:-2px;border-right:0;border-bottom:0}
+.frame::after{bottom:-2px;right:-2px;border-left:0;border-top:0}
+.kv{display:grid;gap:0;margin-top:30px}
+.kv>div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:18px;padding:15px 0;border-top:1px solid var(--line)}
+.kv b{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:500;padding-top:3px}
+.kv span{color:var(--ink2);font-size:15.5px}
+@media (max-width:560px){.kv>div{grid-template-columns:minmax(0,1fr);gap:4px}}
+
+/* pilot */
+.pilot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.pilot>div{background:var(--bg);padding:28px 24px;min-width:0}
+.pilot .n{font-family:var(--mono);font-size:11px;color:var(--gold);letter-spacing:.2em}
+.pilot h3{font-size:24px;letter-spacing:-.03em;margin:14px 0 8px}
+.pilot p{color:var(--ink2);font-size:15px}
+@media (max-width:900px){.pilot{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.pilot{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chips span{font-size:14px;font-weight:500;border:1px solid var(--line2);padding:9px 16px;border-radius:100px;color:var(--ink2);background:var(--panel)}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.team>div{border:1px solid var(--line);background:var(--panel);padding:28px;min-width:0;border-top:2px solid var(--gold)}
+.team b{font-family:var(--display);font-weight:600;font-size:22px;letter-spacing:-.02em;display:block}
+.team i{font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);display:block;margin:8px 0 14px}
+.team span{color:var(--ink2);font-size:15px}
+@media (max-width:860px){.team{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+.faq{max-width:900px;margin-inline:auto;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-family:var(--display);font-weight:600;font-size:18.5px;letter-spacing:-.01em;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:18px;font-family:var(--mono);font-size:22px;color:var(--gold);font-weight:400;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--ink2);padding:0 44px 24px 0;font-size:16px;max-width:70ch}
+
+/* film + form */
+.films{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px}
+@media (max-width:860px){.films{grid-template-columns:minmax(0,1fr)}}
+.film{position:relative;display:block;border:1px solid var(--line2);background:#000;text-decoration:none;overflow:hidden;aspect-ratio:16/9;max-width:100%}
+.film>img{width:100%;height:100%;object-fit:cover;opacity:.5;transition:opacity .3s,transform .7s}
+.film:hover>img{opacity:.7;transform:scale(1.03)}
+.film .meta{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:18px 20px;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+.film .meta div{display:flex;justify-content:space-between;gap:10px;align-items:flex-end}
+.film .t{font-family:var(--display);font-size:clamp(18px,2vw,24px);font-weight:600;letter-spacing:-.02em;text-transform:none;color:var(--ink)}
+.film .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,var(--gold2),var(--gold));box-shadow:0 0 60px -6px var(--gold)}
+.film .play::after{content:"";border-left:19px solid #0A0903;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:6px}
+.film iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.close{background:radial-gradient(800px 420px at 50% 0%,color-mix(in srgb,var(--gold) 11%,transparent),transparent 70%)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;border:1px solid var(--line2);background:var(--panel);padding:clamp(22px,3vw,36px)}
+.field{display:grid;gap:7px;min-width:0}.field.full{grid-column:1/-1}
+@media (max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+label{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+label .opt{color:var(--ink3)}
+input,textarea{width:100%;background:var(--bg);border:1px solid var(--line2);color:var(--ink);font:inherit;font-size:16px;padding:13px 14px;border-radius:2px}
+input:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 20%,transparent)}
+textarea{min-height:112px;resize:vertical}
+.err{font-size:13px;color:var(--red)}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.submit{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:1.25rem;flex-wrap:wrap;margin-top:.4rem}
-.submit .tech{letter-spacing:.14em;text-transform:none;font-size:.72rem;max-width:22rem;line-height:1.6}
-.alert{grid-column:1/-1;display:flex;gap:.9rem;border:1px solid var(--oxblood);background:rgba(143,29,34,.12);padding:1rem 1.1rem;font-size:.95rem}
-.alert::before{content:"";flex:none;width:8px;height:8px;margin-top:.45rem;background:var(--oxblood);transform:rotate(45deg)}
-.done{border:1px solid var(--gunmetal);padding:clamp(2rem,5vw,3rem);display:grid;gap:1.1rem;justify-items:start}
-.done img{width:44px}
-.done h3{font-size:clamp(1.15rem,2.4vw,1.45rem)}
-.done p{margin:0;color:var(--alabaster-dim)}
-.spin{width:12px;height:12px;border:1px solid currentColor;border-right-color:transparent;border-radius:50%;animation:rot .8s linear infinite}
+.ffoot{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.fmsg{grid-column:1/-1;font-size:15px;color:var(--ink2)}.fmsg.ok{color:var(--ok)}.fmsg.bad{color:var(--red)}
+.reach{margin-top:30px;display:grid;gap:14px}
+.reach div{font-size:16px;color:var(--ink)}
+.reach b{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;display:block;margin-bottom:2px}
 
-/* footer */
-footer{border-top:1px solid var(--gunmetal);padding-block:3rem calc(3rem + env(safe-area-inset-bottom,0px));display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
-footer .watch{display:grid;gap:.6rem}
-.legal{flex-basis:100%;margin:0;padding-top:1.5rem;border-top:1px solid var(--gunmetal);font-family:var(--f-tech);font-size:.7rem;letter-spacing:.12em;color:var(--alabaster-mute)}
-.legal a{color:inherit;text-decoration:none;border-bottom:1px solid var(--gunmetal-hi);transition:color .3s,border-color .3s}
-.legal a:hover{color:var(--aurum-light);border-color:var(--aurum)}
-footer .watch .cere{font-size:.95rem;letter-spacing:.3em;color:var(--alabaster-dim)}
-.air{display:flex;align-items:center;gap:1rem;color:var(--alabaster-mute);text-decoration:none}
-.air img{height:26px;width:auto;opacity:.9;transition:opacity .3s}
-.air .tech{transition:color .3s}
-.air:hover img{opacity:1}
-.air:hover .tech{color:var(--aurum-light)}
+footer{border-top:1px solid var(--line);padding-block:48px 60px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}
+.fm{display:flex;align-items:center;gap:14px}.fm img{width:46px;height:46px}
+.fm b{font-family:var(--brand);letter-spacing:.32em;color:var(--gold);font-size:18px;font-weight:700;display:block}
+.fm span{font-family:var(--brand);letter-spacing:.36em;font-size:10px;color:var(--ink3);text-transform:uppercase}
+.fl{display:flex;flex-wrap:wrap;gap:22px;font-size:14px;color:var(--ink2)}.fl a{text-decoration:none}.fl a:hover{color:var(--ink)}
+.air{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.legal{font-size:12.5px;color:var(--ink3);flex-basis:100%;border-top:1px solid var(--line);padding-top:24px;line-height:1.75}
+.legal a{color:var(--ink2)}
 
-@keyframes ignite{0%{clip-path:circle(0% at 50% 50%);filter:brightness(2.2)}60%{filter:brightness(1.15)}100%{clip-path:circle(75% at 50% 50%);filter:brightness(1)}}
-@keyframes settle{0%{letter-spacing:.42em;opacity:0;filter:blur(6px)}100%{letter-spacing:.2em;opacity:1;filter:blur(0)}}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
-@keyframes rot{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.js .rv{opacity:.35;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.sweep,.live,.pipe::after{animation:none}html{scroll-behavior:auto}.rail button.on::before{transition:none}}
 
-@media (max-width:820px){
-  .brief{grid-template-columns:1fr}
-}
-@media (max-width:640px){
-  .gap{grid-template-columns:1fr;gap:2.2rem;padding-left:1.6rem}
-  .gap::before{left:4px;right:auto;top:0;bottom:0;width:1px;height:auto}
-  .beat{padding-top:1.8rem;padding-right:0}
-  .beat::before{top:.2rem;left:calc(-1.6rem)}
-  .span{display:none}
-  form{grid-template-columns:1fr}
-  .facts div{grid-template-columns:1fr;gap:.2rem}
-  .rail .tech:last-child{display:none}
-  .oath{letter-spacing:.26em;gap:.9rem}
-  .oath::before,.oath::after{flex-basis:1.25rem}
-  .film .tc.tr{display:none}
-}
+.hero h1{max-width:21ch}
+@media (min-width:861px){.feed{aspect-ratio:auto;height:100%;min-height:420px}.mapbox{aspect-ratio:4/3}}
+.js .rv{opacity:.6}
+#fieldtiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:700px){#fieldtiles{grid-template-columns:minmax(0,1fr)}}
+#fieldtiles figure{aspect-ratio:4/3}
+@media (min-width:1101px){#surftiles{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,4vw,56px);max-width:1020px;margin-inline:auto;align-items:start}
+.phones figure{margin:0;min-width:0}
+.phones .mid{transform:translateY(-28px)}
+.ph{border:1px solid var(--line2);background:#000;border-radius:clamp(22px,3.4vw,44px);padding:clamp(5px,.8vw,9px);box-shadow:0 40px 90px -30px rgba(203,177,72,.28),0 0 0 1px rgba(255,255,255,.03) inset}
+.ph img{display:block;width:100%;height:auto;border-radius:clamp(17px,2.8vw,36px)}
+.phones figcaption{margin-top:18px;font-size:14px;line-height:1.5;color:var(--ink2);text-align:center}
+.phones figcaption b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:6px}
+@media (max-width:640px){.phones{grid-template-columns:minmax(0,1fr);max-width:300px}.phones .mid{transform:none}}
+#fieldtiles{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){#fieldtiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#fieldtiles figure{aspect-ratio:1/1}
+.ph.hot{border-color:rgba(255,59,48,.55);box-shadow:0 40px 110px -28px rgba(255,59,48,.5)}
+.ph.ok{border-color:rgba(52,209,122,.4);box-shadow:0 40px 100px -30px rgba(52,209,122,.35)}
+.callcard{border:1px solid var(--line2);background:linear-gradient(180deg,#10131F,var(--panel));padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:22px;min-width:0;box-shadow:0 50px 120px -50px rgba(203,177,72,.35)}
+.cc-top{display:flex;align-items:center;gap:14px;min-width:0}
+.cc-av{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#000;border:1px solid var(--gold)}
+.cc-top div{min-width:0;flex:1}.cc-top b{display:block;font-family:var(--display,inherit);font-size:18px;color:var(--ink);font-weight:600}
+.cc-top div span{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
+.cc-live{flex:none;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);border:1px solid color-mix(in srgb,var(--amber) 50%,transparent);padding:5px 10px}
+.cc-play{display:flex;align-items:center;gap:16px;min-width:0}
+#cc-btn{flex:none;width:64px;height:64px;border-radius:50%;border:0;cursor:pointer;color:#141005;background:linear-gradient(180deg,#E9D27A,var(--gold));display:grid;place-items:center;box-shadow:0 0 0 8px rgba(203,177,72,.12),0 12px 40px -8px rgba(203,177,72,.6);transition:transform .2s}
+#cc-btn:hover{transform:scale(1.05)}#cc-btn:focus-visible,.cc-wave:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+#cc-btn .pa{display:none}.playing #cc-btn .pa{display:block}.playing #cc-btn .pl{display:none}
+.playing #cc-btn{animation:ccp 1.6s ease-in-out infinite}@keyframes ccp{50%{box-shadow:0 0 0 14px rgba(203,177,72,.06),0 12px 40px -8px rgba(203,177,72,.6)}}
+.cc-wave{flex:1;min-width:0;height:64px;display:flex;align-items:center;gap:2px;cursor:pointer}
+.cc-wave i{flex:1;min-width:1px;height:var(--h);background:var(--line2);border-radius:2px;transition:background .15s}
+.cc-wave i.on{background:var(--gold)}
+.cc-time{flex:none;font-family:var(--mono);font-size:12px;color:var(--ink2);min-width:34px;text-align:right}
+.cc-tx small{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.cc-tx p{margin-top:8px;font-size:15.5px;line-height:1.6;color:var(--ink);border-left:2px solid var(--gold);padding-left:16px}
+.cc-key{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+.cc-key span{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line2);color:var(--ink);font-size:16px;letter-spacing:0;background:var(--panel2,#0C0F19)}
+@media (prefers-reduced-motion:reduce){.playing #cc-btn{animation:none}}
+figure.frame img{display:block;width:100%;height:auto}
 </style>
 </head>
 <body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="VIGIL home"><img src="assets/vigil-mark.webp" width="34" height="34" alt=""><b>VIGIL</b><sup>™</sup></a>
+    <nav class="links" aria-label="Sections">
+      <a href="#platform">Platform</a>
+      <a href="#incident">Live incident</a>
+      <a href="#ecosystem">Ecosystem</a>
+      <a href="#measured">Measured</a>
+      <a href="#limits">Limits</a>
+      <a href="#pilot">Pilot</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn sm" href="#briefing">Request a briefing</a>
+  </div>
+</header>
 
-<div class="wrap">
-  <header class="rail">
-    <a class="lock" href="#top" aria-label="VIGIL home"><img src="/assets/vigil-mark.webp" width="30" height="30" alt=""><span>VIGIL</span></a>
-    <span class="tech">Pre-release · MMXXVI</span>
-  </header>
+<main id="top">
 
-  <main id="top">
-    <div class="hero">
-      <img class="mark" src="/assets/vigil-mark.webp" width="640" height="640" alt="VIGIL signal star" fetchpriority="high">
-      <h1 class="wordmark">VIGIL</h1>
-      <p class="oath">So that others may live</p>
-      <p class="lede">A warning layer for the cameras a building already owns. When a weapon appears, the people inside know in seconds.</p>
-      <div class="actions">
-        <a class="btn" href="#briefing">Request a briefing
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-        <a class="link" href="#teaser">Watch the teaser</a>
+<section class="hero">
+  <div class="wrap">
+    <div class="pill"><span class="live" aria-hidden="true"></span>AI weapon detection · Active shooter early warning · In live testing since August 2026</div>
+    <h1>A camera that records gives you evidence. <span class="au">A camera that alerts gives you time.</span></h1>
+    <p class="lede">VIGIL™ is AI gun detection for the security cameras you already own. It confirms a visible pistol or rifle in software, on site, and puts the weapon-marked picture in front of your own people in the same second. No monitoring center.</p>
+    <div class="cta">
+      <a class="btn" href="#briefing">Request a briefing</a>
+      <a class="btn line" href="#incident">Watch a real incident unfold</a>
+    </div>
+    <p class="motto">So others may live</p>
+
+    <div class="shot" id="shot">
+      <div class="hud r a"><small>Confirmed · INC-233121</small><b>Rifle · 4K dome</b></div>
+      <div class="hud b"><small>First look to confirm</small><b>1.9 seconds</b></div>
+      <div class="hud c"><small>One incident number</small><b>7 cameras · 4 min</b></div>
+      <div class="glass">
+        <div class="bar"><u></u><u></u><u></u><span>Command View · live walk test · Oct 13, 2026 · 23:32</span></div>
+        <img src="assets/command-view.webp" width="1890" height="925" alt="The VIGIL Command View during a live walk test: fifteen camera tiles on one wall, the header red and reading Rifle Confirmed" fetchpriority="high">
+        <span class="sweep" aria-hidden="true"></span>
       </div>
-      <div class="status tech" aria-label="Status: the watch is in preparation"><i></i>Status · In preparation</div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="strip">
+      <div><b>Runs on site</b>A compact unit beside your recorder</div>
+      <div><b>No monitoring center</b>No analyst between camera and responder</div>
+      <div><b>Cameras you already own</b>Nothing is ripped out</div>
+      <div><b>Video stays yours</b>No face recognition. No audio kept.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="numbers">
+  <div class="wrap">
+    <div class="kpis rv">
+      <div class="kpi"><div class="v">1.9<em>s</em></div><div class="k">First look to confirm</div><p>A pistol on a phone lane, Nov 2. The roster was texted the same second. Fixed cameras ran 3 to 6 seconds that day.</p></div>
+      <div class="kpi"><div class="v">1.04</div><div class="k">Raw false detections per 1,000</div><p>On 965 certified weapon-free frames, before multi-frame confirmation. Our own ceiling is 2.0.</p></div>
+      <div class="kpi"><div class="v" data-count="28299">28,299</div><div class="k">Training images</div><p>17,198 labelled objects across weapons and the look-alikes that fool detectors. Every one graded by a person.</p></div>
+      <div class="kpi"><div class="v">7</div><div class="k">Cameras, one incident</div><p>One subject tracked across seven cameras in four minutes, under one incident number, with a picture at each.</p></div>
+    </div>
+    <p class="fine" style="margin-top:16px">VIGIL’s own sites and team, Oct–Nov 2026 · Not independently audited</p>
+  </div>
+</section>
+
+<section class="band tone rule" id="gap">
+  <div class="wrap split">
+    <div class="rv">
+      <span class="kick"><i></i>The gap</span>
+      <h2>The camera sees it first. The people inside find out last.</h2>
+      <p class="lede">VIGIL is built for the interval between a weapon coming into view and the right people knowing about it.</p>
+      <div class="stat3">
+        <div><b>34</b><span>Active shooter incidents designated by the FBI in 2025, across 21 states and Washington, D.C. Up 42% from 24 the year before.</span></div>
+        <div><b>43</b><span>Per year, the FBI’s five-year average. In 2025, nearly 68% of incidents involved planning by the shooter.</span></div>
+        <div><b>470</b><span>Workplace homicides in 2024, recorded by the U.S. Bureau of Labor Statistics.</span></div>
+      </div>
+    </div>
+    <div class="where rv">
+      <h3>The 2025 incidents · where they happened</h3>
+      <div class="barrow"><span>Places of commerce</span><b>14</b><div class="track"><u style="--w:100%"></u></div></div>
+      <div class="barrow"><span>Open spaces</span><b>7</b><div class="track"><u style="--w:50%"></u></div></div>
+      <div class="barrow"><span>Government sites</span><b>6</b><div class="track"><u style="--w:42.9%"></u></div></div>
+      <div class="barrow"><span>Schools and universities</span><b>4</b><div class="track"><u style="--w:28.6%"></u></div></div>
+      <div class="tot"><span><b>51</b> killed</span><span><b>115</b> wounded</span></div>
+      <p class="fine" style="margin-top:18px">Sources: FBI, Active Shooter Incidents in the United States in 2025 (July 2026) · BLS, Census of Fatal Occupational Injuries 2024</p>
+    </div>
+  </div>
+</section>
+
+<section class="band rule" id="platform">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>What VIGIL is</span>
+      <h2>A software layer that turns the video you already have into confirmed, coordinated weapon alerts.</h2>
+    </div>
+    <div class="tri rv">
+      <div><span class="n">01</span><h3>Overlays</h3><p class="s">It works on what is installed.</p><p>VIGIL connects to existing cameras and recorders, then adds body-worn glasses, drones and phones as extra eyes. Nothing is ripped out.</p></div>
+      <div><span class="n">02</span><h3>Confirms</h3><p class="s">Confirmed in software.</p><p>A detection has to hold across multiple frames before it becomes an alert. There is no remote analyst in the loop and no monitoring center to staff.</p></div>
+      <div><span class="n">03</span><h3>Coordinates</h3><p class="s">Everyone sees one incident.</p><p>One incident number runs through the texts, the app, the command view, the maps, the siren and the glasses, from first alert to closing report.</p></div>
     </div>
 
-    <section id="teaser" aria-labelledby="teaser-h">
-      <div class="head">
-        <h2 class="cere" id="teaser-h">The first look</h2>
-        <p>A first look at the watch.</p>
-      </div>
-      <!--
-        TEASER VIDEO — data-youtube holds the YouTube video ID (the part after youtu.be/).
-        To self-host instead, put an .mp4 URL in data-src; it takes priority over YouTube.
-        Optional: data-poster for a still frame shown before play.
-        Example: data-src="/media/vigil-teaser.mp4" data-poster="/media/vigil-teaser.jpg"
-      -->
-      <div class="film" id="film" data-youtube="xYVI0Gvlb5Y" data-src="" data-poster="">
-        <div class="vf" aria-hidden="true"><b></b><b></b><b></b><b></b></div>
-        <span class="tc tl" aria-hidden="true">CAM 01</span>
-        <span class="tc tr" aria-hidden="true" id="tc">00:00:00:00</span>
-        <span class="tc bl" aria-hidden="true">VIGIL · TEASER</span>
-        <div class="slate">
-          <button class="play" type="button" id="playBtn" aria-label="Play the VIGIL teaser"><svg viewBox="0 0 12 14" fill="currentColor" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg></button>
-          <p class="cere">Light finds you</p>
-          <a class="tech yt" href="https://youtu.be/xYVI0Gvlb5Y" target="_blank" rel="noopener">Teaser · Watch on YouTube</a>
-        </div>
-      </div>
-      <p class="filmnote"><a class="link" href="https://youtu.be/xYVI0Gvlb5Y" target="_blank" rel="noopener">Not playing? Watch on YouTube</a></p>
-    </section>
-
-    <section aria-labelledby="gap-h">
-      <div class="head">
-        <h2 class="cere" id="gap-h">Inside the building, nobody knows yet</h2>
-      </div>
-      <div class="gap">
-        <div class="beat first">
-          <span class="t">T + 0 SEC</span>
-          <h3 class="cere">The camera sees it</h3>
-          <p>The weapon is on video the moment it is drawn, often before the first shot.</p>
-        </div>
-        <div class="beat">
-          <span class="t">T + SECONDS</span>
-          <h3 class="cere">The people do not</h3>
-          <p>A teacher two doors down is still teaching. The office is still answering the phone.</p>
-        </div>
-        <div class="beat">
-          <span class="t">T + MINUTES</span>
-          <h3 class="cere">Help arrives</h3>
-          <p>Call, dispatch, stage, enter. Fast and professional, and still after the moment that mattered.</p>
-        </div>
-        <div class="span" aria-hidden="true"><div class="bracket"><span class="tech">The gap</span></div></div>
-      </div>
-      <p class="verdict">VIGIL fills the gap. It confirms the weapon and tells the people inside, <em>with a picture, in seconds</em>, so they have time to act before help arrives.</p>
-    </section>
-
-    <section id="briefing" aria-labelledby="brief-h">
-      <div class="brief">
-        <aside>
-          <div class="head">
-            <h2 class="cere" id="brief-h">Request a briefing</h2>
-            <p>For schools, districts, facilities, and public-safety partners.</p>
-          </div>
-        </aside>
-
-        <div id="formWrap">
-          <form id="lead" novalidate>
-            <div class="field"><label for="first_name">First name</label><input id="first_name" name="first_name" autocomplete="given-name" required><span class="err"></span></div>
-            <div class="field"><label for="last_name">Last name</label><input id="last_name" name="last_name" autocomplete="family-name" required><span class="err"></span></div>
-            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required><span class="err"></span></div>
-            <div class="field"><label for="phone">Phone <span class="opt">· optional</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"><span class="err"></span></div>
-            <div class="field full"><label for="company">Organization <span class="opt">· optional</span></label><input id="company" name="company" autocomplete="organization" placeholder="School, district, agency, or company"><span class="err"></span></div>
-            <div class="field full"><label for="message">Message <span class="opt">· optional</span></label><textarea id="message" name="message" placeholder="Number of sites, timeline, or what you want to know"></textarea><span class="err"></span></div>
-            <div class="hp" aria-hidden="true"><label for="website_url">Leave empty</label><input id="website_url" name="website_url" tabindex="-1" autocomplete="off"></div>
-            <div class="alert" id="formAlert" role="alert" hidden></div>
-            <div class="submit">
-              <span class="tech">Your details go only to the VIGIL team. No newsletters.</span>
-              <button class="btn" type="submit" id="submitBtn"><span id="btnLabel">Request briefing</span>
-                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
-            </div>
-          </form>
-          <div class="done" id="done" hidden tabindex="-1">
-            <img src="/assets/vigil-mark.webp" width="44" height="44" alt="" loading="lazy" decoding="async">
-            <h3 class="cere">Request received</h3>
-            <p id="doneText">The team will reach out shortly.</p>
-            <span class="tech" id="doneStamp"></span>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="watch">
-      <span class="cere">The watch holds</span>
+    <div class="head rv" style="margin-top:clamp(64px,9vw,120px)">
+      <span class="kick"><i></i>How it works</span>
+      <h2>From first frame to closed incident, in six steps.</h2>
     </div>
-    <a class="air" href="https://useair.net/" target="_blank" rel="noopener">
-      <span class="tech">Powered by</span>
-      <img src="/assets/air.png" width="56" height="26" alt="Air" loading="lazy" decoding="async">
-    </a>
-    <p class="legal">© <span id="yr">2026</span> <a href="https://techcatalyst.co/" target="_blank" rel="noopener">TechCatalyst</a>. All rights reserved.</p>
-  </footer>
-</div>
+    <ol class="pipe rv">
+      <li><div class="d">01</div><h3>See</h3><p>Video arrives from fixed, body-worn, aerial and handheld cameras.</p></li>
+      <li><div class="d">02</div><h3>Detect</h3><p>Each frame is analyzed for a visible handgun or rifle.</p></li>
+      <li class="hot"><div class="d">03</div><h3>Confirm</h3><p>The detection must hold across multiple frames before anyone is alerted.</p></li>
+      <li><div class="d">04</div><h3>Alert</h3><p>Responders get the weapon-marked picture and a SITREP by text and push. Lights and siren change state.</p></li>
+      <li><div class="d">05</div><h3>Track</h3><p>The incident follows the subject camera to camera on a live map, with a fresh picture at each.</p></li>
+      <li><div class="d">06</div><h3>Close</h3><p>A responder ends it with a closing word. The record, pictures and timeline are kept.</p></li>
+    </ol>
+    <div class="states rv">
+      <div class="state" style="--c:var(--amber)"><b>Candidate</b><p>A possible weapon. Responders are put on notice and lights pulse amber. No outside notification.</p></div>
+      <div class="state" style="--c:var(--red)"><b>Confirmed</b><p>The detection held. The alert goes out with the picture and the SITREP. Lights go red.</p></div>
+      <div class="state" style="--c:var(--ok)"><b>All clear</b><p>A responder has closed the incident. Lights go green.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tone rule" id="incident">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>A real incident, replayed</span>
+      <h2>Four minutes. Seven cameras. One incident number.</h2>
+      <p class="lede">A live walk test with a safe prop at night, Oct 13, 2026. These are the frames, the map and the text thread the responders saw. Nothing here is illustrative.</p>
+    </div>
+    <div class="player rv" id="player" aria-label="Incident INC-233121 replay">
+      <div class="top"><span class="id">INC-233121</span><span>Oct 13, 2026</span><span id="p-time">23:31:21</span><span class="st" id="p-state">Rifle confirmed</span></div>
+      <div class="pgrid">
+        <div class="feed" id="p-feed">
+          <span class="tag" id="p-tag">CAM 03 · Driveway</span>
+          <span class="ev" id="p-ev">Rifle confirmed</span>
+        </div>
+        <div class="side">
+          <div class="mapbox" id="p-map"><span>Live map · follows the subject</span></div>
+          <div class="sms"><small>The text thread, same second</small><p id="p-sms">VIGIL INC-233121 · RIFLE CONFIRMED · DRIVEWAY (CAM 03) · 23:31:21</p></div>
+        </div>
+      </div>
+      <div class="rail" id="p-rail" role="tablist" aria-label="Incident timeline"></div>
+    </div>
+    <noscript><ol><li>23:31:21 Rifle confirmed, Driveway (CAM 03)</li><li>23:32:01 Subject moved, Front porch (CAM 06)</li><li>23:32:15 Subject moved, 4K dome (CAM 11)</li><li>23:32:45 Subject moved, Garage (CAM 04)</li><li>23:33:09 Subject moved, NE side (CAM 05)</li><li>23:33:27 Subject moved, Backyard (CAM 07)</li><li>23:34:16 Subject moved, Boat side (CAM 09)</li><li>23:35:09 All clear, closed by a registered responder</li></ol></noscript>
+    <p class="fine" style="margin-top:16px">Report pictures, the web live map and the SMS thread from INC-233121 · Closed from the app by a registered responder · Faces blurred</p>
+  </div>
+</section>
+
+<section class="band rule" id="surfaces">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>One incident, every surface</span>
+      <h2>One confirm. Every surface your people use.</h2>
+      <p class="lede">Every surface is driven from the same confirm and carries the same incident number, so nobody is working from a different picture.</p>
+    </div>
+    <div class="tiles rv">
+      <div class="tile"><figure><img src="assets/s-app.webp" width="528" height="634" loading="lazy" alt="The VIGIL Command app alert screen reading Rifle confirmed, with the weapon-marked picture from a phone camera"></figure><div><b>Command app</b><p>The alert opens red with the weapon, the camera, the incident number and the marked picture.</p></div></div>
+      <div class="tile"><figure><img src="assets/s-text.webp" width="462" height="560" loading="lazy" alt="The VIGIL text thread: a rifle candidate, then a Subject Moved text with the camera path and a fresh picture"></figure><div><b>Text thread</b><p>The confirm, then a SUBJECT MOVED text with a fresh picture at every camera.</p></div></div>
+      <div class="tile"><figure><img src="assets/s-wall.webp" width="390" height="472" loading="lazy" alt="The Command View with the confirmed camera lane outlined in red"></figure><div><b>Command view</b><p>The confirmed lane goes red on the wall and the property map lights the camera.</p></div></div>
+      <div class="tile"><figure><img src="assets/s-map.webp" width="462" height="560" loading="lazy" alt="VIGIL’s live map with camera view cones, the confirming camera in red and the picture pinned to it"></figure><div><b>Live map</b><p>VIGIL’s own map. The marker and picture jump to each camera the subject passes.</p></div></div>
+      <div class="tile"><figure><img src="assets/s-strobe.webp" width="439" height="533" loading="lazy" alt="A network strobe siren lit red on a confirmed weapon"></figure><div><b>Strobe siren</b><p>Amber on a candidate, red with siren on a confirm, green on all clear.</p></div></div>
+      <div class="tile"><figure><img src="assets/s-glasses.webp" width="462" height="560" loading="lazy" alt="The wearer’s own view through smart glasses with the pistol boxed in red"></figure><div><b>Smart glasses</b><p>The wearer’s own view, weapon-marked. The picture goes to the lens and the alert is spoken.</p></div></div>
+    </div>
+    <p class="fine" style="margin-top:16px">All six tiles are screen captures or photos from our own system · Nothing illustrative</p>
+  </div>
+</section>
+
+<section class="band rule" id="call">
+  <div class="wrap split">
+    <div class="rv">
+      <span class="kick"><i></i>The call</span>
+      <h2>A text can be missed. A ringing phone is harder to ignore.</h2>
+      <p class="lede">On a confirm, VIGIL can also place a voice call to every phone on the roster, carried by AiR. A spoken alert says what was seen and where, tells people what to do, and asks each one to press 1 so the roster shows who heard it.</p>
+      <div class="kv">
+        <div><b>Spoken, not just sent</b><span>The weapon and the camera, read aloud in plain words.</span></div>
+        <div><b>Press 1</b><span>Each acknowledgement goes on the incident record.</span></div>
+        <div><b>Alongside the text</b><span>The picture and SITREP still arrive by text and push.</span></div>
+        <div><b>Where it stands</b><span>In drill testing with AiR since December 2026.</span></div>
+      </div>
+    </div>
+    <div class="callcard rv" id="callcard">
+      <div class="cc-top"><span class="cc-av"><img src="assets/vigil-mark.webp" width="40" height="40" alt="" loading="lazy"></span><div><b>VIGIL · AiR Alert</b><span>Incoming voice alert · drill recording · Dec 10, 2026</span></div><span class="cc-live">Drill</span></div>
+      <div class="cc-play">
+        <button type="button" id="cc-btn" aria-label="Play the recorded VIGIL alert call"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path class="pl" d="M8 5v14l11-7z" fill="currentColor"/><path class="pa" d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg></button>
+        <div class="cc-wave" id="cc-wave" role="slider" tabindex="0" aria-label="Position in the recording" aria-valuemin="0" aria-valuemax="27" aria-valuenow="0"><i style="--h:66%"></i><i style="--h:100%"></i><i style="--h:67%"></i><i style="--h:66%"></i><i style="--h:84%"></i><i style="--h:83%"></i><i style="--h:70%"></i><i style="--h:80%"></i><i style="--h:82%"></i><i style="--h:90%"></i><i style="--h:68%"></i><i style="--h:85%"></i><i style="--h:74%"></i><i style="--h:80%"></i><i style="--h:73%"></i><i style="--h:88%"></i><i style="--h:39%"></i><i style="--h:78%"></i><i style="--h:85%"></i><i style="--h:77%"></i><i style="--h:79%"></i><i style="--h:6%"></i><i style="--h:70%"></i><i style="--h:82%"></i><i style="--h:78%"></i><i style="--h:80%"></i><i style="--h:78%"></i><i style="--h:81%"></i><i style="--h:83%"></i><i style="--h:91%"></i><i style="--h:36%"></i><i style="--h:85%"></i><i style="--h:81%"></i><i style="--h:71%"></i><i style="--h:76%"></i><i style="--h:81%"></i><i style="--h:77%"></i><i style="--h:77%"></i><i style="--h:62%"></i><i style="--h:93%"></i><i style="--h:80%"></i><i style="--h:70%"></i><i style="--h:25%"></i><i style="--h:84%"></i><i style="--h:67%"></i><i style="--h:6%"></i><i style="--h:72%"></i><i style="--h:81%"></i><i style="--h:77%"></i><i style="--h:55%"></i><i style="--h:12%"></i><i style="--h:90%"></i><i style="--h:52%"></i><i style="--h:80%"></i><i style="--h:73%"></i><i style="--h:90%"></i><i style="--h:80%"></i><i style="--h:75%"></i><i style="--h:6%"></i><i style="--h:80%"></i><i style="--h:73%"></i><i style="--h:72%"></i><i style="--h:6%"></i><i style="--h:61%"></i><i style="--h:79%"></i><i style="--h:89%"></i><i style="--h:96%"></i><i style="--h:69%"></i><i style="--h:82%"></i><i style="--h:65%"></i><i style="--h:73%"></i><i style="--h:6%"></i></div>
+        <span class="cc-time" id="cc-time">0:27</span>
+      </div>
+      <audio id="cc-audio" preload="none" src="assets/vigil-alert-call.mp3"></audio>
+      <div class="cc-tx"><small>What the call says</small>
+        <p>“This is a drill from VIGIL. A pistol has been confirmed at the VIGIL Phone P1. Emergency services have been notified and dispatched and have a live feed. Check your texts. Take shelter and cover. When safe, check yourself and others for injuries. This is a drill. Press 1 to acknowledge that you received this alert.”</p>
+      </div>
+      <div class="cc-key"><span>1</span>Press 1 to acknowledge</div>
+      <p class="fine">Recorded from a responder’s phone during a drill. The emergency-services line is simulated drill wording. No emergency service was contacted; calls go to our own test roster.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band tone rule" id="app">
+  <div class="wrap">
+    <div class="head c rv">
+      <span class="kick"><i></i>VIGIL Command</span>
+      <h2>The whole watch, in your pocket.</h2>
+      <p class="lede" style="margin-inline:auto">Watch every camera, get the confirm, close the incident. One iPhone app, shown here in the current build.</p>
+    </div>
+    <div class="phones rv">
+      <figure><div class="ph"><img src="assets/app-live.webp" width="660" height="1216" loading="lazy" alt="The VIGIL Command app Live tab showing sixteen cameras with live daytime views"></div><figcaption><b>Watch</b>Sixteen cameras, live. Start the phone’s own camera as another lane with one tap.</figcaption></figure>
+      <figure class="mid"><div class="ph hot"><img src="assets/app-confirm.webp" width="660" height="1216" loading="lazy" alt="The VIGIL Command app alert screen in red: Pistol confirmed at Front Door, with the weapon-marked picture and an All Clear button"></div><figcaption><b>Confirmed</b>The screen goes red with the weapon, the camera, the incident number and the marked picture. Live view and the incident are one tap.</figcaption></figure>
+      <figure><div class="ph ok"><img src="assets/app-clear.webp" width="660" height="1216" loading="lazy" alt="The VIGIL Command app in green after the incident was cleared, still watching and ready to re-open"></div><figcaption><b>Cleared</b>A registered responder closes it. VIGIL keeps watching and re-opens the incident if the weapon is still in view.</figcaption></figure>
+    </div>
+    <p class="fine" style="margin-top:22px;text-align:center">Screen captures from VIGIL Command for iPhone · Live test with a safe training prop · Faces blurred · On TestFlight</p>
+  </div>
+</section>
+
+<section class="band rule" id="ecosystem">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>Sensor ecosystem</span>
+      <h2>Sixteen lanes. Five kinds of camera. One incident picture.</h2>
+    </div>
+    <div class="ecohead rv"><span>Eyes</span><span>Where the alert lands</span></div>
+    <div class="eco rv">
+      <ul>
+        <li><b>10</b><div><strong>Fixed cameras</strong><span>Existing recorder, existing mounts</span></div></li>
+        <li><b>2</b><div><strong>4K network cameras</strong><span>A second brand, full 4K: the HQ dome and the demo kit</span></div></li>
+        <li><b>2</b><div><strong>Smart glasses</strong><span>Two wearers on the same system</span></div></li>
+        <li><b>1</b><div><strong>Drone</strong><span>Live aerial feed</span></div></li>
+        <li><b>1</b><div><strong>Phone camera</strong><span>A responder’s phone as a lane</span></div></li>
+      </ul>
+      <div class="core"><div><span><img src="assets/vigil-mark.webp" width="64" height="64" alt="" loading="lazy"><small>16 lanes · 2 sites</small></span></div></div>
+      <ul class="out">
+        <li><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H9l-5 4z"/></svg></b><div><strong>Text alerts</strong><span>Picture and SITREP to your roster. Replies stay in the thread.</span></div></li>
+        <li><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h4l1.5 5-2.500 1.500a12 12 0 006 6l1.500-2.500 5 1.500v4a2 2 0 01-2 2A17 17 0 014 5a2 2 0 012-2z"/></svg></b><div><strong>Voice call</strong><span>A spoken alert by AiR. Press 1 to acknowledge.</span></div></li>
+        <li><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg></b><div><strong>VIGIL Command app</strong><span>Push, alarm tab, incidents, live view, map, report</span></div></li>
+        <li><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="12"/><path d="M9 20h6M12 16v4"/></svg></b><div><strong>Command view</strong><span>Every lane on one wall, in a browser too</span></div></li>
+        <li><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.800 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg></b><div><strong>Tactical map feed</strong><span>Markers to the TAK ecosystem</span></div></li>
+        <li><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v2M5 12H3M21 12h-2M6 6l1.400 1.400M18 6l-1.400 1.400"/><path d="M7 19a5 5 0 0110 0z"/></svg></b><div><strong>Strobe siren</strong><span>Light and sound by state</span></div></li>
+      </ul>
+    </div>
+    <p class="fine rv" style="margin-top:22px;max-width:980px">Tested with a Reolink recorder and cameras, two Axis 4K cameras and an Axis network strobe siren, Meta Ray-Ban Display glasses, a DJI Mini 3, an iPhone and a Booz Allen Sit(x) TAK server, on house internet and over a Starlink Mini. Camera, siren and TAK integrations are built as generic plugs, so the next brand is configuration, not code. Product names belong to their owners. No partnership is implied.</p>
+  </div>
+</section>
+
+<section class="band rule" id="design">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>Different by design</span>
+      <h2>No monitoring center. The decision stays with your people.</h2>
+    </div>
+    <div class="cmp rv">
+      <div>
+        <h3>The monitored model</h3>
+        <div class="flow"><span>AI flags a firearm</span><i>›</i><span>Vendor ops center</span><i>›</i><span>Analyst reviews</span><i>›</i><span>Site is notified</span></div>
+        <p>Detections are routed to a staffed, around-the-clock operations center, where an analyst reviews the image before the site is notified.</p>
+      </div>
+      <div class="us">
+        <h3>The VIGIL model</h3>
+        <div class="flow"><span>Detect on site</span><i>›</i><span>Multi-frame confirm</span><i>›</i><span>Your responders</span></div>
+        <p>Detection and confirmation run in software on a unit at your site. Your designated responders get the picture directly and make the call.</p>
+      </div>
+    </div>
+    <div class="pts rv" style="margin-top:clamp(32px,4vw,56px)">
+      <div><b>On site</b><span>Detection runs on a compact computer on your network, next to your recorder.</span></div>
+      <div><b>Your roster, your 911</b><span>Alerts go to the people you name. Put your Text-to-911 center on the confirmed-alert roster and dispatch gets the SITREP and picture in the same second as your team.</span></div>
+      <div><b>Any eye</b><span>Fixed, body-worn, aerial and handheld cameras all feed the same incident, and the same tactical map.</span></div>
+    </div>
+    <p class="fine rv" style="margin-top:22px">The trade-off, stated plainly: no human analyst screens an alert before your team sees it. That is why this site includes a limits section · Monitored model as described in leading vendors’ own public materials, 2026</p>
+  </div>
+</section>
+
+<section class="band tone rule" id="evidence">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>Evidence</span>
+      <h2>Evidence is designed in, from a detective’s point of view.</h2>
+    </div>
+    <div class="pts rv">
+      <div><span class="n">01</span><b>One incident number</b><span>Minted once at the confirm and carried on every alert, picture, map marker and report.</span></div>
+      <div><span class="n">02</span><b>Hashed at the confirm</b><span>The original frame is copied byte for byte at each confirm and SHA-256 hashed into a manifest. Annotated copies are made from it, never over it.</span></div>
+      <div><span class="n">03</span><b>Report on demand</b><span>A PDF report: location with the path drawn, summary, timeline, every confirm picture, final SITREP, chain of custody.</span></div>
+      <div><span class="n">04</span><b>The incident thread</b><span>Each incident has its own page with the pictures and a running thread: confirm, every move, replies, escalations, the SITREP.</span></div>
+      <div><span class="n">05</span><b>A disposition, always</b><span>Every incident ends as real, false alarm, test or unresolved, closed only from a registered responder’s phone.</span></div>
+      <div><span class="n">06</span><b>Your video stays yours</b><span>Incident video stays on your recorder, saved from 10 seconds before the confirm to 10 seconds after the close.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band rule" id="field">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>In the field</span>
+      <h2>Real frames from our own cameras. Nothing staged in software.</h2>
+      <p class="lede">From a classroom to a driveway to a drone overhead. Every picture below is from a real VIGIL test.</p>
+    </div>
+    <figure class="frame rv" style="margin:0 0 clamp(18px,2.5vw,28px)"><img src="assets/f-classroom.webp" width="1280" height="720" loading="lazy" alt="A rifle boxed in red on an armed subject in a classroom during a live VIGIL demonstration, every face blurred"><figcaption class="fine" style="padding:12px 14px">Off-site demonstration in a classroom, on a portable 4K camera. Rifle boxed on the subject as VIGIL confirmed it. Safe training prop · Every face blurred</figcaption></figure>
+    <div class="tiles rv" id="fieldtiles">
+      <div class="tile"><figure ><img src="assets/f-tak.webp" width="462" height="286" loading="lazy" alt="The same incident shown as a marker on a tactical TAK map"></figure><div><b>Tactical map</b><p>The same incident as a marker on a TAK map, for teams already working there.</p></div></div>
+      <div class="tile"><figure ><img src="assets/f-phone.webp" width="504" height="504" loading="lazy" alt="A pistol boxed on an armed subject through a phone camera in a kitchen"></figure><div><b>Phone camera</b><p>A responder’s phone as a lane. Pistol boxed on the subject.</p></div></div>
+      <div class="tile"><figure ><img src="assets/f-drone.webp" width="568" height="524" loading="lazy" alt="A rifle boxed on the subject from a drone’s live aerial feed over a driveway"></figure><div><b>Drone</b><p>Live aerial feed over the driveway. Rifle boxed on the subject.</p></div></div>
+      <div class="tile"><figure ><img src="assets/f-eyes.webp" width="216" height="286" loading="lazy" alt="Raw video from the glasses during a walk test, the room lit red by the siren"></figure><div><b>The wearer’s own eyes</b><p>Raw video from the glasses during a walk test, the room lit red by the siren.</p></div></div>
+    </div>
+    <p class="fine" style="margin-top:16px">Faces blurred · Site details cropped · All frames and photos from VIGIL’s own test site and team · Safe training props</p>
+  </div>
+</section>
+
+<section class="band tone rule" id="measured">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>Measured</span>
+      <h2>Our own model, held to a published gate.</h2>
+      <p class="lede">The detection model is our own, trained on our own footage. A new generation goes live only after gate testing and sign-off, and can be rolled back in one step. Every false alarm is closed by a person, kept, and taught back.</p>
+    </div>
+    <div class="tbl rv">
+      <table>
+        <caption class="hp">The current model generation against the one before it</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col">Previous generation</th><th scope="col">Current</th><th scope="col">Basis</th></tr></thead>
+        <tbody>
+          <tr><td>Dog leash under night infrared</td><td>False confirm in 6.8 s</td><td class="g">No confirm</td><td>Held out</td></tr>
+          <tr><td>Aimed handgun at 15 ft, frames above the alert bar</td><td>83</td><td class="g">481</td><td>Test footage</td></tr>
+          <tr><td>Low-ready rifle, time to confirm</td><td>1.7 s</td><td>1.7 s</td><td>Held out</td></tr>
+          <tr><td>Sealed test set, weapons found</td><td>55 of 60</td><td class="w">52 of 60</td><td>Held out</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine" style="margin-top:14px">Held out = kept out of training · Test footage = recorded runs later training may have used · Where a number went down, we show it · Not independently audited</p>
+  </div>
+</section>
+
+<section class="band rule" id="limits">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>Measured limits</span>
+      <h2>What VIGIL does not do yet. We publish this on purpose.</h2>
+    </div>
+    <div class="pts rv">
+      <div><span class="n">01</span><b>Two weapon classes</b><span>Trained today on handguns and rifles. Shotguns, knives and other threat types come later.</span></div>
+      <div><span class="n">02</span><b>Visible weapons only, for now</b><span>VIGIL sees what a camera sees. It does not yet detect gunshots or concealed weapons. Concealed-weapon screening is planned for private sites where people are told about it and agree to it on entry.</span></div>
+      <div><span class="n">03</span><b>Close range first</b><span>Work is concentrated on 0 to 25 ft. Not every distance and pose in that range confirms yet.</span></div>
+      <div><span class="n">04</span><b>Look-alikes</b><span>A leaf blower, a dog leash, a phone held with a leash, and a leash under night infrared each produced a false confirm in field testing. Each was captured and fed back. More will surface.</span></div>
+      <div><span class="n">05</span><b>Not yet instant</b><span>1.9 seconds on a phone lane, 3 to 6 on fixed cameras. The target is instantaneous, every time.</span></div>
+      <div><span class="n">06</span><b>Pre-commercial</b><span>One live test site and a portable kit. Alerts run in test mode to a test roster. Nothing is sent to 911 today. Figures are not independently audited.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tone rule" id="roadmap">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>Status and roadmap</span>
+      <h2>Running today, being built, and coming next.</h2>
+    </div>
+    <div class="road rv">
+      <div style="--c:var(--ok)"><h3>Live now</h3><ul>
+        <li>Detection and multi-frame confirmation, 16 lanes on two sites</li>
+        <li>Text and push alerts with picture, SITREP, address and map link</li>
+        <li>Camera-to-camera follow, with a text and picture at every move</li>
+        <li>Command view, live map and movement trail</li>
+        <li>VIGIL Command for iPhone, on TestFlight</li>
+        <li>Strobe siren output and lockdown control</li>
+        <li>Incident record, hashed originals and PDF report</li>
+      </ul></div>
+      <div style="--c:var(--amber)"><h3>In progress</h3><ul>
+        <li>Multiple armed subjects, each counted, boxed and described in one incident</li>
+        <li>Handgun and rifle accuracy from 0 to 25 ft, lap by lap</li>
+        <li>The next model generation, held to the same gate</li>
+        <li>Detection running on the camera’s own AI chip</li>
+      </ul></div>
+      <div style="--c:var(--blue)"><h3>Next</h3><ul>
+        <li>A packaged unit a customer site can plug in</li>
+        <li>One customer login across app, web and wall</li>
+        <li>More camera platforms</li>
+        <li>Law-enforcement export: original video, hash manifest and the subject’s track in one package</li>
+        <li>Additional weapon classes, starting with shotguns</li>
+        <li>Gunshot detection</li>
+        <li>Concealed-weapon screening for private, notice-and-consent entry points</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band rule" id="who">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>Where VIGIL fits</span>
+      <h2>Active shooter early warning, wherever a camera already watches the door.</h2>
+      <p class="lede">Most attacks begin with a weapon in plain view: in a parking lot, at an entrance, in a hallway. VIGIL is built to turn that first sighting into a confirmed alert, before a shot is fired.</p>
+    </div>
+    <div class="pts rv">
+      <div><b>Schools and campuses</b><span>AI gun detection on the cameras a school already has. Staff, school resource officers and administrators get the weapon-marked picture and location, so a lockdown decision starts from a picture.</span></div>
+      <div><b>Workplaces and corporate campuses</b><span>Workplace violence early warning for lobbies, loading docks and parking structures, sent to your own security team with no outside monitoring center.</span></div>
+      <div><b>Houses of worship</b><span>Visual weapon detection at entrances and approaches, with alerts to the safety team’s phones by text, push and voice call.</span></div>
+      <div><b>Stadiums, arenas and venues</b><span>One incident number across fixed cameras, body-worn glasses, drones and phones, on a live map your command post can follow.</span></div>
+      <div><b>Healthcare, government and public buildings</b><span>A handgun or rifle confirmed on camera reaches the people responsible for the building in seconds, with evidence preserved from the first frame.</span></div>
+      <div><b>Police and public-safety teams</b><span>The same picture responders on site see, as a marker on a tactical map, with the subject’s path camera to camera.</span></div>
+    </div>
+    <p class="fine rv" style="margin-top:22px">Today VIGIL detects a visible pistol or rifle, including AR-15-style rifles. Shotguns, gunshot detection and concealed-weapon screening are future work. VIGIL cannot stop an attack by itself · Pre-commercial, opening to pilot programs</p>
+  </div>
+</section>
+
+<section class="band tone rule" id="pilot">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>The pilot</span>
+      <h2>Start with one site. Measure it on your own cameras.</h2>
+    </div>
+    <div class="pilot rv">
+      <div><span class="n">01</span><h3>Survey</h3><p>We map your cameras, recorder and network, and agree where VIGIL watches.</p></div>
+      <div><span class="n">02</span><h3>Install</h3><p>One on-site unit connects to your existing video. Your lanes, your map, your roster.</p></div>
+      <div><span class="n">03</span><h3>Prove</h3><p>Walk tests on your cameras with safe props. You get the measured results, misses included.</p></div>
+      <div><span class="n">04</span><h3>Scale</h3><p>Site by site, on the roster, protocol and reporting your security team already runs.</p></div>
+    </div>
+    <div class="chips rv" aria-label="Designed for">
+      <span>Schools and campuses</span><span>Stadiums, arenas and venues</span><span>Federal and government buildings</span><span>Corporate campuses</span><span>Healthcare</span><span>Houses of worship</span><span>Hotels and hospitality</span><span>Retail, distribution and logistics</span><span>Executive and residential protection</span><span>First responders and field teams</span>
+    </div>
+  </div>
+</section>
+
+<section class="band rule" id="team">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kick"><i></i>The team</span>
+      <h2>A detective, a cybersecurity veteran and a wireless operator.</h2>
+      <p class="lede">Everything here was designed, written and built in-house: the detection, the alerting, the command view and the app.</p>
+    </div>
+    <div class="team rv">
+      <div><b>Andrew Garcia</b><i>Founder and CEO</i><span>A detective in Los Angeles for more than ten years. Founder and CEO of a U.S. defense-industry firearms manufacturer serving law-enforcement, government and military customers. B.A. Criminology; graduate work in cybercrime and cybersecurity, Boston University.</span></div>
+      <div><b>Gabriel Sirlopu</b><i>Co-founder · CISO</i><span>25 years in cybersecurity and software development, including work for the Department of Defense and FinTech.</span></div>
+      <div><b>Mychal Riley</b><i>Partner · Lexvor Wireless, AiR</i><span>Owner of Lexvor Wireless and AiR, the platform VIGIL will be powered by. Carrier and platform relationships.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tone rule" id="faq">
+  <div class="wrap">
+    <div class="head c rv">
+      <span class="kick"><i></i>Questions</span>
+      <h2>Straight answers.</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>What is VIGIL?</summary><p>VIGIL is an AI weapon threat detection platform. It is a software layer that connects to the security cameras and recorders a site already owns, confirms a visible handgun or rifle on site, and sends the weapon-marked picture and a SITREP to the site's own responders in the same second.</p></details>
+      <details><summary>How is VIGIL different from monitored AI gun detection?</summary><p>Monitored systems route each detection to a vendor's staffed operations center, where an analyst reviews the image before the site is told. VIGIL confirms in software on a unit at your site and alerts your designated responders directly. There is no monitoring center. The trade-off is that no human analyst screens an alert first, which is why VIGIL publishes its measured limits.</p></details>
+      <details><summary>Does VIGIL work with the cameras we already have?</summary><p>Yes. VIGIL was built to overlay existing camera and recorder infrastructure. It has been tested with fixed cameras on an existing recorder, 4K network cameras from a second brand, smart glasses, a drone and a phone camera, all feeding one incident.</p></details>
+      <details><summary>How fast is a confirmed alert?</summary><p>In our own testing the fastest measured time from first look to confirm is 1.9 seconds, on a phone lane, with the roster texted the same second. Fixed cameras measured 3 to 6 seconds. Smart glasses measured 3.5 seconds. These are our own measurements and are not independently audited.</p></details>
+      <details><summary>How does VIGIL reduce false alarms?</summary><p>A detection has to hold across multiple frames before it becomes an alert, and the model is trained on look-alike objects as well as weapons. On 965 certified weapon-free frames, the current model produced 1.04 raw false detections per 1,000 before confirmation. False confirms have happened in field testing, including a leaf blower and a dog leash. Each was closed by a person, kept and taught back.</p></details>
+      <details><summary>Is VIGIL an active shooter detection system?</summary><p>VIGIL is an AI weapon detection and active shooter early-warning system. It is built to confirm a visible handgun or rifle on camera and alert a site's responders in seconds, ideally before a shot is fired. Today it detects weapons by sight; gunshot detection is not available yet. It cannot stop an attack by itself. It gives the people on site time and a picture.</p></details>
+      <details><summary>Can VIGIL detect an AR-15, a pistol or other firearms?</summary><p>VIGIL is trained today on two weapon classes: handguns (pistols) and rifles, including AR-15-style rifles. It detects them when they are visible to a camera. Shotguns and other weapon types are planned and not available yet.</p></details>
+      <details><summary>Can VIGIL be used for school safety and school shooting early warning?</summary><p>Yes. Schools and campuses are a primary use. VIGIL runs on the cameras a school already has and sends the weapon-marked picture and location to the staff, school resource officers and administrators the school names. VIGIL is pre-commercial and is opening to pilot programs; it is not yet deployed in schools.</p></details>
+      <details><summary>Does VIGIL work for workplaces, houses of worship and public buildings?</summary><p>Yes. VIGIL is designed for corporate campuses, healthcare, houses of worship, stadiums and venues, government buildings, retail and logistics sites, anywhere existing security cameras can see an entrance, a lobby or a parking approach.</p></details>
+      <details><summary>Does VIGIL detect gunshots?</summary><p>Not yet. Today VIGIL is visual gun detection: it looks for a visible weapon on camera so an alert can go out before a shot is fired. Gunshot detection is future work.</p></details>
+      <details><summary>Does VIGIL detect concealed weapons?</summary><p>Not yet. Today VIGIL detects weapons a camera can see. Concealed-weapon screening is planned for later, for private sites and entry points where people are given notice that they will be screened and agree to it. It is not a current focus.</p></details>
+      <details><summary>Can VIGIL place a phone call when a weapon is confirmed?</summary><p>Yes, in drill testing. On a confirm VIGIL can place a voice call to every phone on the roster, carried by AiR. A spoken alert says what was seen and where, and each person presses 1 to acknowledge. The weapon-marked picture still arrives by text and push.</p></details>
+      <details><summary>What does VIGIL not detect?</summary><p>Today VIGIL is trained on two weapon classes, handguns and rifles. It does not yet detect concealed weapons, gunshots, shotguns, knives or other threat types. Those are future work. Work is concentrated on 0 to 25 feet.</p></details>
+      <details><summary>Does VIGIL use face recognition or record audio?</summary><p>No. VIGIL does not use face recognition and does not keep audio. Video stays on the site's own recorder.</p></details>
+      <details><summary>Does VIGIL call 911?</summary><p>Not today. In testing, every alert goes to our own test roster and nothing is sent to 911 or any emergency service. The direct text to 911 comes with a pilot program, where a site can put its Text-to-911 center on the confirmed-alert roster.</p></details>
+      <details><summary>What evidence does VIGIL keep?</summary><p>Each incident gets one incident number, a timeline, every confirm picture, a closing disposition and a PDF report. The original frame is copied byte for byte at each confirm and SHA-256 hashed into a manifest. Annotated copies are made from it, never over it.</p></details>
+      <details><summary>Is VIGIL available now?</summary><p>VIGIL is pre-commercial and in live testing at one test site plus a portable kit. It is opening to pilot partners: schools and campuses, venues, government buildings, corporate campuses, healthcare, houses of worship and public-safety teams. Request a briefing at get-vigil.com.</p></details>
+      <details><summary>Who builds VIGIL?</summary><p>VIGIL AI is a United States company founded by Andrew Garcia, a detective in Los Angeles with more than ten years of service, with co-founder and CISO Gabriel Sirlopu and partner Mychal Riley of Lexvor Wireless and AiR.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band rule close" id="briefing">
+  <div class="wrap">
+    <div class="head c rv">
+      <span class="kick"><i></i>See it run</span>
+      <h2>A live walk test says more than a website.</h2>
+    </div>
+    <div class="films rv" style="margin-bottom:clamp(48px,7vw,96px)">
+      <a class="film" href="https://youtu.be/11ZWOZ-94KI" target="_blank" rel="noopener" data-youtube="11ZWOZ-94KI">
+        <img src="assets/command-view.webp" width="1890" height="925" loading="lazy" alt="">
+        <span class="play" aria-hidden="true"></span>
+        <span class="meta"><div><span>VIGIL · Demonstration</span><span>● REC</span></div><div><span class="t">A live weapon confirm, start to all clear</span><span>YouTube</span></div></span>
+      </a>
+      <a class="film" href="https://youtu.be/xYVI0Gvlb5Y" target="_blank" rel="noopener" data-youtube="xYVI0Gvlb5Y">
+        <img src="assets/f-drone.webp" width="568" height="524" loading="lazy" alt="">
+        <span class="play" aria-hidden="true"></span>
+        <span class="meta"><div><span>VIGIL · Teaser</span><span>CAM 01</span></div><div><span class="t">Light finds you</span><span>YouTube</span></div></span>
+      </a>
+    </div>
+    <div class="split" style="align-items:start">
+      <div class="rv">
+        <span class="kick"><i></i>Request a briefing</span>
+        <h2>See it on your own cameras.</h2>
+        <p class="lede">For schools, venues, facilities, enterprises and public-safety partners. Commercial terms and multi-site licensing are discussed directly, under NDA.</p>
+        <div class="reach">
+          <div><b>Email</b>andrew@get-vigil.com</div>
+          <div><b>Company</b>VIGIL AI · United States</div>
+        </div>
+      </div>
+      <form id="lead" class="rv" novalidate>
+        <div class="field"><label for="first_name">First name</label><input id="first_name" name="first_name" autocomplete="given-name" required><span class="err"></span></div>
+        <div class="field"><label for="last_name">Last name</label><input id="last_name" name="last_name" autocomplete="family-name" required><span class="err"></span></div>
+        <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required><span class="err"></span></div>
+        <div class="field"><label for="phone">Phone <span class="opt">· optional</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"><span class="err"></span></div>
+        <div class="field full"><label for="company">Organization <span class="opt">· optional</span></label><input id="company" name="company" autocomplete="organization" placeholder="School, district, venue, agency or company"><span class="err"></span></div>
+        <div class="field full"><label for="message">Message <span class="opt">· optional</span></label><textarea id="message" name="message" placeholder="Number of sites, number of cameras, timeline, or what you want to know"></textarea><span class="err"></span></div>
+        <div class="hp" aria-hidden="true"><label for="website_url">Leave empty</label><input id="website_url" name="website_url" tabindex="-1" autocomplete="off"></div>
+        <div class="ffoot"><p class="fine">Your details go only to the VIGIL team. No newsletters.</p><button class="btn" type="submit" id="send">Request briefing</button></div>
+        <p class="fmsg" id="fmsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fm"><img src="assets/vigil-mark.webp" width="46" height="46" alt="" loading="lazy"><div><b>VIGIL™</b><span>So others may live</span></div></div>
+    <nav class="fl" aria-label="Footer"><a href="#platform">Platform</a><a href="#measured">Measured</a><a href="#limits">Limits</a><a href="#pilot">Pilot</a><a href="#faq">FAQ</a><a href="#briefing">Briefing</a></nav>
+    <a class="air" href="https://useair.net/" target="_blank" rel="noopener"><span>Powered by</span><img src="assets/air.png" width="56" height="26" alt="AiR" loading="lazy"></a>
+    <p class="legal">© <span id="yr">2026</span> VIGIL AI. Built with <a href="https://techcatalyst.co/" target="_blank" rel="noopener">TechCatalyst</a>. All rights reserved. VIGIL™ trademark registration pending. VIGIL is pre-commercial and runs in test mode. Results shown are our own measurements and have not been independently audited. Implementation detail is available under NDA. Product names belong to their owners; no partnership is implied.</p>
+  </div>
+</footer>
 
 <script>
-(() => {
-  const yr=document.getElementById('yr'); if (yr) yr.textContent = new Date().getFullYear();
+(function(){
+  var root=document.documentElement; root.classList.add('js');
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var onSite=/(^|\.)get-vigil\.com$|netlify\.app$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+  document.getElementById('yr').textContent=Math.max(2026,new Date().getFullYear());
 
-  /* Teaser video: YouTube (click to load) or a self-hosted file in data-src */
-  const film = document.getElementById('film');
-  const src = film.dataset.src && film.dataset.src.trim();
-  const yt = film.dataset.youtube && film.dataset.youtube.trim();
-  if (yt && !src) {
-    const playBtn = document.getElementById('playBtn');
-    const watchUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(yt)}`;
-    const load = () => {
-      /* YouTube needs to see where it is embedded (else "Error 153").
-         Off a real web address (opened as a local file), send people to YouTube instead. */
-      if (!/^https?:$/.test(location.protocol)) { window.open(watchUrl, '_blank', 'noopener'); return; }
-      const f = document.createElement('iframe');
-      const params = new URLSearchParams({ autoplay: '1', rel: '0', playsinline: '1' });
-      if (location.origin && location.origin !== 'null') params.set('origin', location.origin);
-      f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
-      f.src = `https://www.youtube.com/embed/${encodeURIComponent(yt)}?${params}`;
-      f.title = 'VIGIL teaser film';
-      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-      f.allowFullscreen = true;
-      film.appendChild(f); film.classList.add('ready');
-    };
-    playBtn.addEventListener('click', load, { once: true });
-    film.addEventListener('click', e => { if (!e.target.closest('a') && !film.classList.contains('ready')) load(); });
+  var shot=document.getElementById('shot');
+  function fit(){ if(shot) shot.style.setProperty('--h',(shot.clientHeight-80)+'px'); }
+  fit(); addEventListener('resize',fit); addEventListener('load',fit);
+
+  /* reveal and count-up */
+  var rv=[].slice.call(document.querySelectorAll('.rv'));
+  function count(el){ var to=+el.dataset.count,t0=null; if(reduce||!to)return;
+    function step(t){ if(!t0)t0=t; var p=Math.min(1,(t-t0)/1300); el.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString('en-US'); if(p<1)requestAnimationFrame(step); }
+    requestAnimationFrame(step); }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(!e.isIntersecting)return; e.target.classList.add('in'); [].forEach.call(e.target.querySelectorAll('[data-count]'),count); io.unobserve(e.target); }); },{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    rv.forEach(function(el){io.observe(el);});
+  } else rv.forEach(function(el){el.classList.add('in');});
+
+  /* incident replay: INC-233121, the frames and map the responders saw */
+  var S=[
+    {t:'23:31:21',cam:'CAM 03',place:'Driveway',ev:'Rifle confirmed',img:'i1',map:'m1'},
+    {t:'23:32:01',cam:'CAM 06',place:'Front porch',ev:'Subject moved',img:'i2',map:'m1'},
+    {t:'23:32:15',cam:'CAM 11',place:'4K dome',ev:'Subject moved',img:'i3',map:'m2'},
+    {t:'23:32:45',cam:'CAM 04',place:'Garage',ev:'Subject moved',img:'i4',map:'m2'},
+    {t:'23:33:09',cam:'CAM 05',place:'NE side',ev:'Subject moved',img:'i5',map:'m3'},
+    {t:'23:33:27',cam:'CAM 07',place:'Backyard',ev:'Subject moved',img:'i6',map:'m4'},
+    {t:'23:34:16',cam:'CAM 09',place:'Boat side',ev:'Subject moved',img:'i7',map:'m4'},
+    {t:'23:35:09',cam:'CAM 09',place:'All clear',ev:'All clear',img:'i7',map:'m4',clear:true}
+  ];
+  var P=document.getElementById('player'),feed=document.getElementById('p-feed'),map=document.getElementById('p-map'),rail=document.getElementById('p-rail');
+  var imgs={},maps={},btns=[],cur=-1,timer=null,DUR=3200,held=false;
+  function mk(parent,key,store,alt){ if(store[key])return; var im=new Image(); im.src='assets/'+key+'.webp'; im.alt=alt; im.decoding='async'; parent.insertBefore(im,parent.firstChild); store[key]=im; }
+  S.forEach(function(s,i){
+    mk(feed,s.img,imgs,'Camera frame at '+s.place+' with the subject and weapon boxed');
+    mk(map,s.map,maps,'Live map with the confirming camera lit red');
+    var b=document.createElement('button'); b.type='button'; b.setAttribute('role','tab');
+    b.innerHTML='<b>'+s.t+'</b><span>'+s.place+'</span>'; b.style.setProperty('--dur',DUR+'ms');
+    b.addEventListener('click',function(){ held=true; show(i); });
+    rail.appendChild(b); btns.push(b);
+  });
+  function show(i){
+    cur=i; var s=S[i];
+    Object.keys(imgs).forEach(function(k){imgs[k].classList.toggle('on',k===s.img);});
+    Object.keys(maps).forEach(function(k){maps[k].classList.toggle('on',k===s.map);});
+    btns.forEach(function(b,j){ b.classList.toggle('on',j===i&&!held); b.classList.toggle('done',j<i||(j===i&&held)); b.setAttribute('aria-selected',j===i?'true':'false'); });
+    P.classList.toggle('clear',!!s.clear);
+    document.getElementById('p-time').textContent=s.t;
+    document.getElementById('p-state').textContent=s.clear?'All clear':(i===0?'Rifle confirmed':'Tracking · camera '+(i+1)+' of 7');
+    document.getElementById('p-tag').textContent=s.clear?'Incident closed':s.cam+' · '+s.place;
+    document.getElementById('p-ev').textContent=s.ev;
+    document.getElementById('p-sms').textContent=s.clear?'VIGIL INC-233121 · ALL CLEAR · CLOSED BY RESPONDER 1 · 23:35:09':'VIGIL INC-233121 · '+(i===0?'RIFLE CONFIRMED':'SUBJECT MOVED')+' · '+s.place.toUpperCase()+' ('+s.cam+') · '+s.t;
   }
-  if (src) {
-    const v = document.createElement('video');
-    v.src = src; v.controls = true; v.playsInline = true; v.preload = 'metadata';
-    if (film.dataset.poster) v.poster = film.dataset.poster;
-    v.setAttribute('aria-label', 'VIGIL teaser film');
-    film.appendChild(v); film.classList.add('ready');
-  } else {
-    /* idle timecode, so the frame reads as a live camera */
-    const tc = document.getElementById('tc');
-    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!reduce) {
-      const t0 = performance.now(); const p = n => String(n).padStart(2, '0');
-      setInterval(() => {
-        const ms = performance.now() - t0, s = Math.floor(ms / 1000);
-        tc.textContent = `${p(Math.floor(s/3600))}:${p(Math.floor(s/60)%60)}:${p(s%60)}:${p(Math.floor(ms/1000*24)%24)}`;
-      }, 1000/24);
-    }
-  }
+  function tick(){ if(held)return; show((cur+1)%S.length); }
+  show(0);
+  if(!reduce){ timer=setInterval(tick,DUR); }
+  P.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'){held=true;show(Math.min(S.length-1,cur+1));} if(e.key==='ArrowLeft'){held=true;show(Math.max(0,cur-1));} });
 
-  /* Lead form → /api/lead (Netlify Function holds the intake endpoint and token) */
-  const ENDPOINT = '/api/lead';
-  const form = document.getElementById('lead');
-  const btn = document.getElementById('submitBtn');
-  const label = document.getElementById('btnLabel');
-  const alertBox = document.getElementById('formAlert');
-  const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  /* the recorded alert call */
+  (function(){ var au=document.getElementById('cc-audio'),btn=document.getElementById('cc-btn'),wave=document.getElementById('cc-wave'),tm=document.getElementById('cc-time'),card=document.getElementById('callcard'); if(!au)return;
+    var bars=[].slice.call(wave.children),D=26.7;
+    function fmt(t){t=Math.max(0,Math.round(t));return Math.floor(t/60)+':'+('0'+t%60).slice(-2);}
+    function paint(){ var d=au.duration||D,p=au.currentTime/d,n=Math.round(p*bars.length); bars.forEach(function(b,i){b.classList.toggle('on',i<n);}); tm.textContent=fmt(au.paused&&!au.currentTime?d:d-au.currentTime); wave.setAttribute('aria-valuenow',Math.round(au.currentTime)); }
+    btn.addEventListener('click',function(){ if(au.paused){ var p=au.play(); if(p&&p.catch)p.catch(function(){}); } else au.pause(); });
+    au.addEventListener('play',function(){card.classList.add('playing');}); au.addEventListener('pause',function(){card.classList.remove('playing');});
+    au.addEventListener('ended',function(){card.classList.remove('playing');au.currentTime=0;paint();}); au.addEventListener('timeupdate',paint);
+    function seek(x){ var r=wave.getBoundingClientRect(); au.currentTime=Math.min(.999,Math.max(0,(x-r.left)/r.width))*(au.duration||D); paint(); }
+    wave.addEventListener('click',function(e){seek(e.clientX);});
+    wave.addEventListener('keydown',function(e){ if(e.key==='ArrowRight')au.currentTime=Math.min((au.duration||D)-.1,au.currentTime+2); if(e.key==='ArrowLeft')au.currentTime=Math.max(0,au.currentTime-2); paint(); });
+  })();
 
-  const rules = {
-    first_name: v => v ? '' : 'Enter your first name.',
-    last_name: v => v ? '' : 'Enter your last name.',
-    email: v => !v ? 'Enter your email.' : emailRe.test(v) ? '' : 'Enter a full email, like name@school.org.',
-    phone: v => !v || v.replace(/\D/g, '').length >= 7 ? '' : 'Enter a phone number with area code, or leave it blank.'
-  };
-  const setErr = (el, msg) => {
-    const f = el.closest('.field'); f.classList.toggle('invalid', !!msg);
-    f.querySelector('.err').textContent = msg; el.setAttribute('aria-invalid', msg ? 'true' : 'false');
-  };
-  Object.keys(rules).forEach(id => {
-    const el = document.getElementById(id);
-    el.addEventListener('blur', () => { if (el.value || el.closest('.field').classList.contains('invalid')) setErr(el, rules[id](el.value.trim())); });
-    el.addEventListener('input', () => { if (el.closest('.field').classList.contains('invalid')) setErr(el, rules[id](el.value.trim())); });
+  /* film: play in place on the real site, open YouTube anywhere else */
+  [].forEach.call(document.querySelectorAll('.film[data-youtube]'),function(a){
+    a.addEventListener('click',function(ev){ if(!onSite)return; ev.preventDefault();
+      var f=document.createElement('iframe'); f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(a.dataset.youtube)+'?autoplay=1&rel=0&modestbranding=1';
+      f.title='VIGIL video'; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true; a.appendChild(f); });
   });
 
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    alertBox.hidden = true;
-    let first = null;
-    for (const id of Object.keys(rules)) {
-      const el = document.getElementById(id); const msg = rules[id](el.value.trim());
-      setErr(el, msg); if (msg && !first) first = el;
-    }
-    if (first) { first.focus(); return; }
-    if (document.getElementById('website_url').value) return; /* bot */
-
-    const val = id => document.getElementById(id).value.trim();
-    const payload = {
-      first_name: val('first_name'), last_name: val('last_name'),
-      email: val('email'), phone: val('phone'),
-      company: val('company'), message: val('message'),
-      website_url: val('website_url')
-    };
-
-    btn.disabled = true; label.textContent = 'Sending';
-    const spin = document.createElement('span'); spin.className = 'spin'; btn.querySelector('svg').replaceWith(spin);
-    try {
-      const res = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
-      if (!res.ok) {
-        let detail = ''; try { const j = await res.json(); detail = j.error || j.message || ''; } catch (_) {}
-        throw new Error(detail || `status ${res.status}`);
-      }
-      document.getElementById('doneText').textContent = `Thank you, ${payload.first_name}. The team will reach out to ${payload.email} shortly.`;
-      const d = new Date();
-      document.getElementById('doneStamp').textContent = `Logged · ${d.toISOString().slice(0,16).replace('T',' ')} UTC`;
-      form.hidden = true; const done = document.getElementById('done'); done.hidden = false; done.focus();
-    } catch (err) {
-      alertBox.textContent = 'Your request did not go through. Check your connection and send it again. Nothing was lost; your details are still in the form.';
-      alertBox.hidden = false;
-      console.warn('Lead submit failed:', err);
-    } finally {
-      btn.disabled = false; label.textContent = 'Request briefing';
-      const s = btn.querySelector('.spin'); if (s) s.outerHTML = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
-    }
+  /* briefing form: same fields and endpoint as the live site */
+  var form=document.getElementById('lead'),msg=document.getElementById('fmsg'),send=document.getElementById('send'),emailRe=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  function setErr(id,text){ var i=document.getElementById(id); i.parentNode.querySelector('.err').textContent=text||''; i.setAttribute('aria-invalid',text?'true':'false'); return !text; }
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault(); msg.className='fmsg'; msg.textContent='';
+    var d={}; ['first_name','last_name','email','phone','company','message','website_url'].forEach(function(k){ d[k]=(form.elements[k].value||'').trim(); });
+    var ok=setErr('first_name',d.first_name?'':'Enter your first name.');
+    ok=setErr('last_name',d.last_name?'':'Enter your last name.')&&ok;
+    ok=setErr('email',emailRe.test(d.email)?'':'Enter a valid email address.')&&ok;
+    if(!ok){ msg.className='fmsg bad'; msg.textContent='Check the highlighted fields and send again.'; return; }
+    if(!onSite){ msg.textContent='This is a preview. The form sends once the page is live on get-vigil.com.'; return; }
+    send.disabled=true; send.textContent='Sending';
+    fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+      .then(function(r){ if(!r.ok) throw new Error(r.status); form.reset(); msg.className='fmsg ok'; msg.textContent='Request received. The team will reach out shortly.'; })
+      .catch(function(){ msg.className='fmsg bad'; msg.textContent='That did not send. Try again, or email andrew@get-vigil.com.'; })
+      .then(function(){ send.disabled=false; send.textContent='Request briefing'; });
   });
 })();
 </script>
