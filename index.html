@@ -89,7 +89,24 @@ h3{font-family:var(--display);font-weight:600;font-size:20px;letter-spacing:-.01
 .links{display:flex;gap:28px}
 .links a{font-size:14px;font-weight:500;color:var(--ink2);text-decoration:none;transition:color .2s}
 .links a:hover{color:var(--ink)}
-@media (max-width:1040px){.links{display:none}}
+.menu-btn,.links .menu-cta,.nav-cta .short{display:none}
+.nav-cta{white-space:nowrap}
+/* tablet and phone: the section links fold into a drop-down menu */
+@media (max-width:1040px){
+  .nav .wrap{gap:12px}
+  .menu-btn{display:grid;place-content:center;gap:5px;width:44px;height:44px;margin-right:-8px;padding:0;background:none;border:0;cursor:pointer;flex:none}
+  .menu-btn span{display:block;width:22px;height:2px;border-radius:1px;background:var(--ink);transition:transform .25s,opacity .2s}
+  .nav.open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .nav.open .menu-btn span:nth-child(2){opacity:0}
+  .nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .links{position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;padding:8px max(20px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px));background:var(--bg);border-bottom:1px solid var(--line2);box-shadow:0 30px 60px -20px #000;max-height:calc(100vh - 70px - env(safe-area-inset-top,0px));max-height:calc(100dvh - 70px - env(safe-area-inset-top,0px));overflow-y:auto;overscroll-behavior:contain;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility 0s .2s}
+  .nav.open .links{visibility:visible;opacity:1;transform:none;transition:opacity .2s,transform .2s}
+  .links a{display:flex;align-items:center;min-height:54px;font-family:var(--display);font-size:19px;font-weight:600;letter-spacing:-.01em;color:var(--ink);border-bottom:1px solid var(--line)}
+  .links .menu-cta{display:flex;justify-content:center;margin-top:20px;color:#0A0903;border-bottom:0;font-size:16px}
+  .links .menu-cta:hover{color:#0A0903}
+}
+@media (max-width:440px){.nav-cta .long{display:none}.nav-cta .short{display:inline}.brand b{font-size:18px;letter-spacing:.28em}}
+@media (max-width:1040px) and (prefers-reduced-motion:reduce){.links,.nav.open .links,.menu-btn span{transition:none}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--display);font-size:15px;font-weight:600;letter-spacing:-.005em;text-decoration:none;padding:15px 26px;border-radius:2px;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .25s,background .2s,border-color .2s;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#0A0903}
 .btn:hover{transform:translateY(-1px);box-shadow:0 10px 40px -8px color-mix(in srgb,var(--gold) 60%,transparent)}
 .btn.line{background:transparent;color:var(--ink);border-color:var(--line2)}
@@ -422,13 +439,54 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justif
 .cc-key span{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line2);color:var(--ink);font-size:16px;letter-spacing:0;background:var(--panel2,#0C0F19)}
 @media (prefers-reduced-motion:reduce){.playing #cc-btn{animation:none}}
 figure.frame img{display:block;width:100%;height:auto}
+
+/* phone refinements */
+.fl a{padding-block:10px}
+.cc-top div span{display:block;line-height:1.5}
+@media (max-width:600px){
+  /* measured table: one card per row instead of a sideways scroll */
+  .tbl{overflow:visible;border:0;background:none;display:grid;gap:12px}
+  .tbl table,.tbl tbody,.tbl tr,.tbl td{display:block;min-width:0;width:auto}
+  .tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .tbl tbody{display:grid;gap:12px}
+  .tbl tr{border:1px solid var(--line);background:var(--panel);padding:16px 18px}
+  .tbl td{padding:6px 0;border:0;display:flex;justify-content:space-between;gap:16px;white-space:normal}
+  .tbl td:first-child{font-family:var(--display);font-weight:600;font-size:16px;color:var(--ink);padding:0 0 10px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+  .tbl td[data-label]::before{content:attr(data-label);font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);padding-top:2px}
+  .tbl td:nth-child(n+2){text-align:right}
+}
+@media (max-width:560px){
+  /* incident player: map and text thread stack, timeline scrolls sideways */
+  .side{grid-template-columns:minmax(0,1fr)}
+  .sms{border-left:0;border-top:1px solid var(--line)}
+  .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;position:relative}
+  .rail::-webkit-scrollbar{display:none}
+  .rail button,.rail button:nth-child(-n+4){flex:0 0 auto;width:112px;border-bottom:0;border-right:1px solid var(--line);scroll-snap-align:start;min-height:56px}
+  .rail button:last-child{border-right:0}
+  .player .top{padding:12px 14px;gap:6px 14px}
+  .stat3>div{grid-template-columns:88px minmax(0,1fr);gap:14px}
+  .stat3 b{font-size:36px}
+  summary{font-size:17px}
+  .film .play{width:62px;height:62px}
+  .cta .btn{flex:1 1 100%}
+}
+@media (max-width:420px){
+  .callcard{padding:18px}
+  .cc-play{gap:12px}
+  #cc-btn{width:54px;height:54px}
+  .cc-wave{gap:2px}
+  .cc-wave i:nth-child(2n){display:none}
+  .cc-live{padding:4px 8px}
+  .pill{font-size:10.5px;letter-spacing:.12em;padding:8px 14px}
+  .tiles{gap:10px}
+}
 </style>
 </head>
 <body>
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="VIGIL home"><img src="assets/vigil-mark.webp" width="34" height="34" alt=""><b>VIGIL</b><sup>™</sup></a>
-    <nav class="links" aria-label="Sections">
+    <nav class="links" id="site-menu" aria-label="Sections">
       <a href="#platform">Platform</a>
       <a href="#incident">Live incident</a>
       <a href="#ecosystem">Ecosystem</a>
@@ -436,8 +494,10 @@ figure.frame img{display:block;width:100%;height:auto}
       <a href="#limits">Limits</a>
       <a href="#pilot">Pilot</a>
       <a href="#faq">FAQ</a>
+      <a class="btn menu-cta" href="#briefing">Request a briefing</a>
     </nav>
-    <a class="btn sm" href="#briefing">Request a briefing</a>
+    <a class="btn sm nav-cta" href="#briefing"><span class="long">Request a briefing</span><span class="short">Briefing</span></a>
+    <button class="menu-btn" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -737,10 +797,10 @@ figure.frame img{display:block;width:100%;height:auto}
         <caption class="hp">The current model generation against the one before it</caption>
         <thead><tr><th scope="col">Measure</th><th scope="col">Previous generation</th><th scope="col">Current</th><th scope="col">Basis</th></tr></thead>
         <tbody>
-          <tr><td>Dog leash under night infrared</td><td>False confirm in 6.8 s</td><td class="g">No confirm</td><td>Held out</td></tr>
-          <tr><td>Aimed handgun at 15 ft, frames above the alert bar</td><td>83</td><td class="g">481</td><td>Test footage</td></tr>
-          <tr><td>Low-ready rifle, time to confirm</td><td>1.7 s</td><td>1.7 s</td><td>Held out</td></tr>
-          <tr><td>Sealed test set, weapons found</td><td>55 of 60</td><td class="w">52 of 60</td><td>Held out</td></tr>
+          <tr><td>Dog leash under night infrared</td><td data-label="Previous generation">False confirm in 6.8 s</td><td class="g" data-label="Current">No confirm</td><td data-label="Basis">Held out</td></tr>
+          <tr><td>Aimed handgun at 15 ft, frames above the alert bar</td><td data-label="Previous generation">83</td><td class="g" data-label="Current">481</td><td data-label="Basis">Test footage</td></tr>
+          <tr><td>Low-ready rifle, time to confirm</td><td data-label="Previous generation">1.7 s</td><td data-label="Current">1.7 s</td><td data-label="Basis">Held out</td></tr>
+          <tr><td>Sealed test set, weapons found</td><td data-label="Previous generation">55 of 60</td><td class="w" data-label="Current">52 of 60</td><td data-label="Basis">Held out</td></tr>
         </tbody>
       </table>
     </div>
@@ -942,6 +1002,16 @@ figure.frame img{display:block;width:100%;height:auto}
   var onSite=/(^|\.)get-vigil\.com$|netlify\.app$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
   document.getElementById('yr').textContent=Math.max(2026,new Date().getFullYear());
 
+  /* mobile menu */
+  (function(){ var nav=document.querySelector('.nav'),btn=nav&&nav.querySelector('.menu-btn'),menu=document.getElementById('site-menu'); if(!btn)return;
+    function set(open){ nav.classList.toggle('open',open); btn.setAttribute('aria-expanded',open?'true':'false'); btn.setAttribute('aria-label',open?'Close menu':'Open menu'); }
+    btn.addEventListener('click',function(){ set(!nav.classList.contains('open')); });
+    menu.addEventListener('click',function(e){ if(e.target.closest('a')) set(false); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&nav.classList.contains('open')){ set(false); btn.focus(); } });
+    document.addEventListener('click',function(e){ if(nav.classList.contains('open')&&!nav.contains(e.target)) set(false); });
+    addEventListener('resize',function(){ if(innerWidth>1040) set(false); });
+  })();
+
   var shot=document.getElementById('shot');
   function fit(){ if(shot) shot.style.setProperty('--h',(shot.clientHeight-80)+'px'); }
   fit(); addEventListener('resize',fit); addEventListener('load',fit);
@@ -984,6 +1054,7 @@ figure.frame img{display:block;width:100%;height:auto}
     Object.keys(maps).forEach(function(k){maps[k].classList.toggle('on',k===s.map);});
     btns.forEach(function(b,j){ b.classList.toggle('on',j===i&&!held); b.classList.toggle('done',j<i||(j===i&&held)); b.setAttribute('aria-selected',j===i?'true':'false'); });
     P.classList.toggle('clear',!!s.clear);
+    if(rail.scrollWidth>rail.clientWidth+1){ var bt=btns[i]; rail.scrollTo({left:bt.offsetLeft-(rail.clientWidth-bt.offsetWidth)/2,behavior:reduce?'auto':'smooth'}); }
     document.getElementById('p-time').textContent=s.t;
     document.getElementById('p-state').textContent=s.clear?'All clear':(i===0?'Rifle confirmed':'Tracking · camera '+(i+1)+' of 7');
     document.getElementById('p-tag').textContent=s.clear?'Incident closed':s.cam+' · '+s.place;
