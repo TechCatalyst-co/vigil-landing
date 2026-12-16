@@ -5,7 +5,7 @@
 ## Key facts
 - Category: AI weapon detection, AI gun detection, active shooter detection and early warning, school safety technology, workplace violence prevention, critical incident alerting
 - Who it is for: schools and campuses, workplaces and corporate campuses, houses of worship, stadiums and venues, healthcare, government and public buildings, retail and logistics, public-safety teams
-- Detects: visible handguns (pistols) and rifles, including AR-15-style rifles (two classes today). Visual detection, not gunshot (audio) detection. Not concealed weapons. Not knives yet.
+- Detects: visible handguns (pistols) and rifles, including AR-15-style rifles (two classes today). Gunshot detection, shotguns and concealed-weapon screening are future work, not available today.
 - Where it runs: on a compact unit at the customer site, beside the existing recorder. Video stays on site.
 - Confirmation: in software, across multiple frames. No remote human analyst.
 - Alerts: a voice call carried by AiR with press-1 acknowledgement (in drill testing), text and push with the weapon-marked picture and a SITREP, a command view, a live map, a strobe siren, smart glasses, and a tactical map feed.
@@ -42,10 +42,10 @@ In our own testing the fastest measured time from first look to confirm is 1.9 s
 A detection has to hold across multiple frames before it becomes an alert, and the model is trained on look-alike objects as well as weapons. On 965 certified weapon-free frames, the current model produced 1.04 raw false detections per 1,000 before confirmation. False confirms have happened in field testing, including a leaf blower and a dog leash. Each was closed by a person, kept and taught back.
 
 ### Is VIGIL an active shooter detection system?
-VIGIL is an AI weapon detection and active shooter early-warning system. It is built to confirm a visible handgun or rifle on camera and alert a site's responders in seconds, ideally before a shot is fired. It detects weapons by sight, not gunshots by sound, and it cannot stop an attack by itself. It gives the people on site time and a picture.
+VIGIL is an AI weapon detection and active shooter early-warning system. It is built to confirm a visible handgun or rifle on camera and alert a site's responders in seconds, ideally before a shot is fired. Today it detects weapons by sight; gunshot detection is not available yet. It cannot stop an attack by itself. It gives the people on site time and a picture.
 
 ### Can VIGIL detect an AR-15, a pistol or other firearms?
-VIGIL is trained today on two weapon classes: handguns (pistols) and rifles, including AR-15-style rifles. It detects them when they are visible to a camera. It does not yet claim shotguns, knives or concealed weapons.
+VIGIL is trained today on two weapon classes: handguns (pistols) and rifles, including AR-15-style rifles. It detects them when they are visible to a camera. Shotguns and other weapon types are planned and not available yet.
 
 ### Can VIGIL be used for school safety and school shooting early warning?
 Yes. Schools and campuses are a primary use. VIGIL runs on the cameras a school already has and sends the weapon-marked picture and location to the staff, school resource officers and administrators the school names. VIGIL is pre-commercial and is opening to pilot programs; it is not yet deployed in schools.
@@ -54,13 +54,16 @@ Yes. Schools and campuses are a primary use. VIGIL runs on the cameras a school 
 Yes. VIGIL is designed for corporate campuses, healthcare, houses of worship, stadiums and venues, government buildings, retail and logistics sites, anywhere existing security cameras can see an entrance, a lobby or a parking approach.
 
 ### Does VIGIL detect gunshots?
-No. VIGIL is visual gun detection. It looks for a visible weapon on camera so an alert can go out before a shot is fired. It does not listen for gunfire and keeps no audio.
+Not yet. Today VIGIL is visual gun detection: it looks for a visible weapon on camera so an alert can go out before a shot is fired. Gunshot detection is future work.
+
+### Does VIGIL detect concealed weapons?
+Not yet. Today VIGIL detects weapons a camera can see. Concealed-weapon screening is planned for later, for private sites and entry points where people are given notice that they will be screened and agree to it. It is not a current focus.
 
 ### Can VIGIL place a phone call when a weapon is confirmed?
 Yes, in drill testing. On a confirm VIGIL can place a voice call to every phone on the roster, carried by AiR. A spoken alert says what was seen and where, and each person presses 1 to acknowledge. The weapon-marked picture still arrives by text and push.
 
 ### What does VIGIL not detect?
-Today VIGIL is trained on two weapon classes, handguns and rifles. It does not detect concealed weapons, and it does not yet detect knives or other threat types. Work is concentrated on 0 to 25 feet.
+Today VIGIL is trained on two weapon classes, handguns and rifles. It does not yet detect concealed weapons, gunshots, shotguns, knives or other threat types. Those are future work. Work is concentrated on 0 to 25 feet.
 
 ### Does VIGIL use face recognition or record audio?
 No. VIGIL does not use face recognition and does not keep audio. Video stays on the site's own recorder.
@@ -79,7 +82,7 @@ VIGIL AI is a United States company founded by Andrew Garcia, a detective in Los
 
 ## Limits, stated plainly
 - Two weapon classes: handguns and rifles.
-- Visible weapons only.
+- Visible weapons only today. Gunshot detection and concealed-weapon screening (for private, notice-and-consent entry points) are planned, not available.
 - Close range first: 0 to 25 ft.
 - Look-alikes: a leaf blower, a dog leash, a phone held with a leash, and a leash under night infrared each produced a false confirm in field testing.
 - Not yet instant.

@@ -5,7 +5,7 @@
 ## Key facts
 - Category: AI weapon detection, AI gun detection, active shooter detection and early warning, school safety technology, workplace violence prevention, critical incident alerting
 - Who it is for: schools and campuses, workplaces and corporate campuses, houses of worship, stadiums and venues, healthcare, government and public buildings, retail and logistics, public-safety teams
-- Detects: visible handguns (pistols) and rifles, including AR-15-style rifles (two classes today). Visual detection, not gunshot (audio) detection. Not concealed weapons. Not knives yet.
+- Detects: visible handguns (pistols) and rifles, including AR-15-style rifles (two classes today). Gunshot detection, shotguns and concealed-weapon screening are future work, not available today.
 - Where it runs: on a compact unit at the customer site, beside the existing recorder. Video stays on site.
 - Confirmation: in software, across multiple frames. No remote human analyst.
 - Alerts: a voice call carried by AiR with press-1 acknowledgement (in drill testing), text and push with the weapon-marked picture and a SITREP, a command view, a live map, a strobe siren, smart glasses, and a tactical map feed.
